@@ -1,0 +1,14 @@
+# Eight-page report outline
+
+All numerical findings, figures, and conclusions are pending actual experiments. Confirm the course's rules on whether references count toward eight pages.
+
+1. **Page 1 — Motivation and research questions.** Classification under a small adaptation budget; why depth might matter. State both controlled investigations. Identify the frozen-head baseline and the independent matched-budget depth-allocation extension. Preview contributions without inventing outcomes.
+2. **Page 2 — Related work.** ModernBERT architecture; LoRA and low-rank updates; AdaLoRA and allocation motivation. Distinguish fixed early/late experiments from learned adaptive allocation. Cite the primary references.
+3. **Page 3 — Methodology.** Split provenance and leakage control, tokenizer/truncation, pooling, rank table and parameter derivation, seeds, initialization/order controls, settings and checkpoint selection. Include protocol diagram or concise table.
+4. **Page 4 — Investigation 1: placement at fixed budget.** Actual accuracy/macro-F1 table with mean, sample SD, seed counts; paired early/uniform/late differences at each budget. Discuss head-only baseline, effect size, and final paired bootstrap intervals with limitations.
+5. **Page 5 — Investigation 2: budget within placement.** Accuracy versus budget; rank-dependent placement advantages and gap changes. Treat interactions descriptively with paired seeds and avoid unsupported significance claims. Explain whether extra parameters help consistently.
+6. **Page 6 — Efficiency and resources.** Accuracy/time and accuracy/memory plots; measured throughput; GPU model, driver and versions, physical/accumulated batches, wall versus active training time, and total compute. Discuss gradient propagation through frozen suffixes and baseline/prefix savings.
+7. **Page 7 — Failure analysis and limitations.** Confusion matrices, paired disagreements, representative high-confidence mistakes, predefined length-bin accuracy/counts, truncation, seed uncertainty, single dataset/model/GPU scope, multiple comparisons, and resumed-run timing caveats. Include examples from actual predictions.
+8. **Page 8 — Contributions, conclusions, citations.** Answer both questions only after results. Separate implemented contributions from observed effects; suggest future work. Include coding-LLM acknowledgment, artifact location, and compact references (or place references outside eight pages if allowed).
+
+Suggested artifact mapping: `summary.csv`, `paired_comparisons.csv`, `accuracy_budget.png`, `time_accuracy.png`, `memory_accuracy.png`, `learning_curves.png`, `confusion_*.png`, `length_bins.csv`, `prediction_disagreements.json`, and `representative_mistakes.json`. Report test results only after the validation-based protocol is finalized. Archive `final_protocol.json`, `pilot.json`, manifests, settings, and environment details.

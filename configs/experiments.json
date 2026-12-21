@@ -1,0 +1,62 @@
+{
+  "early_only_high": {
+    "adapter_parameters": 270336,
+    "classifier_parameters": 3076,
+    "early_rank": 8,
+    "late_rank": 0
+  },
+  "early_only_low": {
+    "adapter_parameters": 67584,
+    "classifier_parameters": 3076,
+    "early_rank": 2,
+    "late_rank": 0
+  },
+  "early_only_medium": {
+    "adapter_parameters": 135168,
+    "classifier_parameters": 3076,
+    "early_rank": 4,
+    "late_rank": 0
+  },
+  "head_only": {
+    "adapter_parameters": 0,
+    "classifier_parameters": 3076,
+    "early_rank": 0,
+    "late_rank": 0
+  },
+  "late_only_high": {
+    "adapter_parameters": 270336,
+    "classifier_parameters": 3076,
+    "early_rank": 0,
+    "late_rank": 8
+  },
+  "late_only_low": {
+    "adapter_parameters": 67584,
+    "classifier_parameters": 3076,
+    "early_rank": 0,
+    "late_rank": 2
+  },
+  "late_only_medium": {
+    "adapter_parameters": 135168,
+    "classifier_parameters": 3076,
+    "early_rank": 0,
+    "late_rank": 4
+  },
+  "uniform_high": {
+    "adapter_parameters": 270336,
+    "classifier_parameters": 3076,
+    "early_rank": 4,
+    "late_rank": 4
+  },
+  "uniform_low": {
+    "adapter_parameters": 67584,
+    "classifier_parameters": 3076,
+    "early_rank": 1,
+    "late_rank": 1
+  },
+  "uniform_medium": {
+    "adapter_parameters": 135168,
+    "classifier_parameters": 3076,
+    "early_rank": 2,
+    "late_rank": 2
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "adapter_lr": 0.0001,
+  "attention": "sdpa",
+  "checkpoint_steps": 200,
+  "classifier_lr": 0.001,
+  "clip": 1.0,
+  "effective_batch": 64,
+  "epochs": 3,
+  "gradient_checkpointing": false,
+  "max_length": 256,
+  "precision": "bf16",
+  "warmup": 0.06,
+  "weight_decay": 0.01
+}
