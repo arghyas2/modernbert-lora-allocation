@@ -1,0 +1,119 @@
+[
+  {
+    "budget": "low",
+    "left": "uniform_low",
+    "mean_accuracy_gap": 0.007,
+    "n": 3,
+    "paired_seeds": [
+      42,
+      43,
+      44
+    ],
+    "right": "early_only_low",
+    "std_accuracy_gap": 0.0019913005242247536
+  },
+  {
+    "budget": "low",
+    "left": "uniform_low",
+    "mean_accuracy_gap": 0.0051111111111111105,
+    "n": 3,
+    "paired_seeds": [
+      42,
+      43,
+      44
+    ],
+    "right": "late_only_low",
+    "std_accuracy_gap": 0.001568645322610611
+  },
+  {
+    "budget": "low",
+    "left": "early_only_low",
+    "mean_accuracy_gap": -0.001888888888888889,
+    "n": 3,
+    "paired_seeds": [
+      42,
+      43,
+      44
+    ],
+    "right": "late_only_low",
+    "std_accuracy_gap": 0.0006254627916220944
+  },
+  {
+    "budget": "medium",
+    "left": "uniform_medium",
+    "mean_accuracy_gap": 0.005611111111111111,
+    "n": 3,
+    "paired_seeds": [
+      42,
+      43,
+      44
+    ],
+    "right": "early_only_medium",
+    "std_accuracy_gap": 0.00033678765702728166
+  },
+  {
+    "budget": "medium",
+    "left": "uniform_medium",
+    "mean_accuracy_gap": 0.0047777777777777775,
+    "n": 3,
+    "paired_seeds": [
+      42,
+      43,
+      44
+    ],
+    "right": "late_only_medium",
+    "std_accuracy_gap": 0.0008388704928078613
+  },
+  {
+    "budget": "medium",
+    "left": "early_only_medium",
+    "mean_accuracy_gap": -0.0008333333333333334,
+    "n": 3,
+    "paired_seeds": [
+      42,
+      43,
+      44
+    ],
+    "right": "late_only_medium",
+    "std_accuracy_gap": 0.000939118972465387
+  },
+  {
+    "budget": "high",
+    "left": "uniform_high",
+    "mean_accuracy_gap": 0.0065,
+    "n": 3,
+    "paired_seeds": [
+      42,
+      43,
+      44
+    ],
+    "right": "early_only_high",
+    "std_accuracy_gap": 0.0006821127309893712
+  },
+  {
+    "budget": "high",
+    "left": "uniform_high",
+    "mean_accuracy_gap": 0.007416666666666666,
+    "n": 3,
+    "paired_seeds": [
+      42,
+      43,
+      44
+    ],
+    "right": "late_only_high",
+    "std_accuracy_gap": 0.0006009252125773319
+  },
+  {
+    "budget": "high",
+    "left": "early_only_high",
+    "mean_accuracy_gap": 0.0009166666666666666,
+    "n": 3,
+    "paired_seeds": [
+      42,
+      43,
+      44
+    ],
+    "right": "late_only_high",
+    "std_accuracy_gap": 0.0006614378277661478
+  }
+]

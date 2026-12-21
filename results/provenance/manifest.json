@@ -1,0 +1,29 @@
+{
+  "classes": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+  ],
+  "dataset": "fancyzhx/ag_news",
+  "dataset_revision": "eb185aade064a813bc0b7f42de02595523103ca4",
+  "max_length": 256,
+  "model": "answerdotai/ModernBERT-base",
+  "model_revision": "8949b909ec900327062f0ebf497f51aef5e6f0c8",
+  "requested_revisions": [
+    "main",
+    "main"
+  ],
+  "sizes": {
+    "test": 7600,
+    "train": 108000,
+    "validation": 12000
+  },
+  "split_digest": "5e1916bf03200f1c1679475dc192ba499949696f426c60934c1e09185f5e318f",
+  "split_seed": 1729,
+  "truncation_frequency": {
+    "test": 0.0,
+    "train": 0.0002962962962962963,
+    "validation": 0.0004166666666666667
+  }
+}

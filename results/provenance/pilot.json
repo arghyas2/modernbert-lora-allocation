@@ -1,0 +1,36 @@
+{
+  "code": "5a51202229e4f4272b2741767d21e78eac3ff50758aacb9654d6656959a9914f",
+  "data_digest": "b7bc542422b42de2c362c169eab943592648846c458e0670a5ddadf7b78bfa57",
+  "hardware": {
+    "cuda": "12.4",
+    "deterministic_algorithms": true,
+    "driver": "610.43.02",
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "gpu_bytes": 42430300160,
+    "platform": "Linux-5.14.0-687.24.1.el9_8.x86_64-x86_64-with-glibc2.34",
+    "python": "3.12.9",
+    "tf32": false,
+    "versions": {
+      "datasets": "3.5.0",
+      "numpy": "2.2.5",
+      "scikit-learn": "1.6.1",
+      "torch": "2.6.0+cu124",
+      "transformers": "4.51.3"
+    }
+  },
+  "physical_batch": 64,
+  "settings": {
+    "adapter_lr": 0.0001,
+    "attention": "sdpa",
+    "checkpoint_steps": 200,
+    "classifier_lr": 0.001,
+    "clip": 1.0,
+    "effective_batch": 64,
+    "epochs": 3,
+    "gradient_checkpointing": false,
+    "max_length": 256,
+    "precision": "bf16",
+    "warmup": 0.06,
+    "weight_decay": 0.01
+  }
+}

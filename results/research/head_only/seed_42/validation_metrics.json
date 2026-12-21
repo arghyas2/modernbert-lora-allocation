@@ -1,0 +1,43 @@
+{
+  "accuracy": 0.9035,
+  "macro_f1": 0.9033550488770163,
+  "per_class": {
+    "Business": {
+      "f1-score": 0.8669328010645376,
+      "precision": 0.8652058432934927,
+      "recall": 0.8686666666666667,
+      "support": 3000.0
+    },
+    "Sci/Tech": {
+      "f1-score": 0.8758735440931781,
+      "precision": 0.8744186046511628,
+      "recall": 0.8773333333333333,
+      "support": 3000.0
+    },
+    "Sports": {
+      "f1-score": 0.9658922392486406,
+      "precision": 0.9550342130987293,
+      "recall": 0.977,
+      "support": 3000.0
+    },
+    "World": {
+      "f1-score": 0.9047216111017092,
+      "precision": 0.9188724647645239,
+      "recall": 0.891,
+      "support": 3000.0
+    },
+    "accuracy": 0.9035,
+    "macro avg": {
+      "f1-score": 0.9033550488770163,
+      "precision": 0.9033827814519771,
+      "recall": 0.9035,
+      "support": 12000.0
+    },
+    "weighted avg": {
+      "f1-score": 0.9033550488770163,
+      "precision": 0.9033827814519773,
+      "recall": 0.9035,
+      "support": 12000.0
+    }
+  }
+}

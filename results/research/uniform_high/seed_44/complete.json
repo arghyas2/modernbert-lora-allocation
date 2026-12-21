@@ -1,0 +1,21 @@
+{
+  "best_accuracy": 0.9360833333333334,
+  "best_epoch": 3,
+  "epoch": 3,
+  "examples": 324000,
+  "identity_digest": "9071369d29923e0255922cd05c952c4ac85b14508da73bc69b8df9d466f3fd78",
+  "next_batch": 0,
+  "parameters": {
+    "adapter": 270336,
+    "classifier": 3076,
+    "total": 273412
+  },
+  "peak_allocated": 9850819584,
+  "peak_reserved": 18511560704,
+  "steady_examples": 323360,
+  "steady_examples_per_second": 429.7124101478495,
+  "steady_seconds": 752.5032844379402,
+  "step": 5064,
+  "train_seconds": 754.4656051589409,
+  "wall_seconds": 795.4672582090006
+}

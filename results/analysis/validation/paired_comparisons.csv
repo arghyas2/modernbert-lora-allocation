@@ -1,0 +1,10 @@
+left,right,budget,paired_seeds,n,mean_accuracy_gap,std_accuracy_gap
+uniform_low,early_only_low,low,"[42, 43, 44]",3,0.007,0.0019913005242247536
+uniform_low,late_only_low,low,"[42, 43, 44]",3,0.0051111111111111105,0.001568645322610611
+early_only_low,late_only_low,low,"[42, 43, 44]",3,-0.001888888888888889,0.0006254627916220944
+uniform_medium,early_only_medium,medium,"[42, 43, 44]",3,0.005611111111111111,0.00033678765702728166
+uniform_medium,late_only_medium,medium,"[42, 43, 44]",3,0.0047777777777777775,0.0008388704928078613
+early_only_medium,late_only_medium,medium,"[42, 43, 44]",3,-0.0008333333333333334,0.000939118972465387
+uniform_high,early_only_high,high,"[42, 43, 44]",3,0.0065,0.0006821127309893712
+uniform_high,late_only_high,high,"[42, 43, 44]",3,0.007416666666666666,0.0006009252125773319
+early_only_high,late_only_high,high,"[42, 43, 44]",3,0.0009166666666666666,0.0006614378277661478

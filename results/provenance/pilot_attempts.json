@@ -1,0 +1,30 @@
+[
+  {
+    "batch": 64,
+    "name": "early_only_high",
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "{'name': 'early_only_high', 'batch': 64, 'seconds': 2.4035822660000576, 'peak': 9856614400}\n"
+  },
+  {
+    "batch": 64,
+    "name": "uniform_high",
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "{'name': 'uniform_high', 'batch': 64, 'seconds': 2.5254692450000675, 'peak': 10137632768}\n"
+  },
+  {
+    "batch": 64,
+    "name": "late_only_high",
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "{'name': 'late_only_high', 'batch': 64, 'seconds': 1.8190727019998576, 'peak': 5521801216}\n"
+  },
+  {
+    "batch": 64,
+    "name": "head_only",
+    "returncode": 0,
+    "stderr": "",
+    "stdout": "{'name': 'head_only', 'batch': 64, 'seconds': 1.1203511030000755, 'peak': 1172307968}\n"
+  }
+]

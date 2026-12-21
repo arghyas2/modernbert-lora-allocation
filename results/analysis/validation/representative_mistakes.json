@@ -1,0 +1,5402 @@
+[
+  {
+    "confidence": 0.9998218417167664,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9998218417167664,
+      1.4736571756657213e-05,
+      9.313801274402067e-05,
+      7.030426058918238e-05
+    ],
+    "seed": 42,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.999473512172699,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00023043846886139363,
+      0.999473512172699,
+      0.00023775336740072817,
+      5.826396954944357e-05
+    ],
+    "seed": 42,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9991239905357361,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 5777,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00012921907182317227,
+      0.9991239905357361,
+      0.0004270161152817309,
+      0.0003198202757630497
+    ],
+    "seed": 42,
+    "text": "Activities Slowly Resume in Florida Schools Hit Hard by Storm The Lemon Bay Manta Rays were not going to let a hurricane get in the way of football. On Friday, they headed to the practice field for the first time in eight ",
+    "token_length": 52,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.998151957988739,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 116477,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.000953878159634769,
+      0.998151957988739,
+      0.0007545796688646078,
+      0.00013958320778328925
+    ],
+    "seed": 42,
+    "text": "An Effort at a Union Comes Up a Loser at the Track A former exercise rider at Santa Anita stables in California had hoped to organize a strike by the stable hands just before the racing season resumed the morning after Christmas.",
+    "token_length": 50,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9980795383453369,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0008319268235936761,
+      0.9980795383453369,
+      0.0009879375575110316,
+      0.00010053070582216606
+    ],
+    "seed": 42,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9973588585853577,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 45872,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0003732472250703722,
+      0.000923795741982758,
+      0.9973588585853577,
+      0.0013441148912534118
+    ],
+    "seed": 42,
+    "text": "Johnson Will Retire Nov. 1 As CACI #39;s No. 2 Executive The Arlington government contractor said in a statement that the 58-year-old Johnson, its second in command, is leaving  quot;to pursue personal interests and spend more time with his family and ",
+    "token_length": 60,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9967832565307617,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 84298,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9967832565307617,
+      0.0003909339429810643,
+      0.0023392862640321255,
+      0.00048652521218173206
+    ],
+    "seed": 42,
+    "text": "Netherlands brings me luck: Manmohan Singh: World News: The Hague, Nov 8 : Indian Prime Minister Manmohan Singh says a visit to the Netherlands brought him luck. It was on his return from a visit to this country in 1991 that he was called upon to ",
+    "token_length": 61,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9965202808380127,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 77820,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0034294312354177237,
+      5.751868229708634e-06,
+      0.9965202808380127,
+      4.454053851077333e-05
+    ],
+    "seed": 42,
+    "text": "* Prospects of tighter monetary policy played down Japan #39;s central bank yesterday predicted the economy would shift into inflation for the first time since 1997 during the next fiscal year, though it strongly signalled that this would not trigger a tightening of monetary policy.",
+    "token_length": 54,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9961793422698975,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 95814,
+    "length_bin": "(64.0, 128.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0034416757989674807,
+      3.4138731280108914e-05,
+      0.9961793422698975,
+      0.0003447889757808298
+    ],
+    "seed": 42,
+    "text": "FedEx, New York Life Press Bush on Trade as China #39;s Power Grows US companies such as FedEx Corp. and New York Life Insurance Co. are pleading with President George W. Bush to start discussions on a Pacific Rim free-trade bloc as he heads to this weekend #39;s regional economic summit.",
+    "token_length": 69,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.995305061340332,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 93756,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0010204429272562265,
+      0.0035478100180625916,
+      0.995305061340332,
+      0.00012672945740632713
+    ],
+    "seed": 42,
+    "text": "GLAZER HOUNDED WHERE EVER HE GOES Yesterday Deutsche bank were reported to be involved in talks on Monday with the Glazer camp about the possibility of replacing JP Morgan - not any more they ain #39;t.",
+    "token_length": 51,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9998284578323364,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9998284578323364,
+      6.539357855217531e-06,
+      7.601753895869479e-05,
+      8.887350850272924e-05
+    ],
+    "seed": 43,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9997946619987488,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      9.460214641876519e-05,
+      0.9997946619987488,
+      8.749268454266712e-05,
+      2.3183254597824998e-05
+    ],
+    "seed": 43,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9989778995513916,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 116477,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0002032603952102363,
+      0.9989778995513916,
+      0.0006876210682094097,
+      0.00013123478856869042
+    ],
+    "seed": 43,
+    "text": "An Effort at a Union Comes Up a Loser at the Track A former exercise rider at Santa Anita stables in California had hoped to organize a strike by the stable hands just before the racing season resumed the morning after Christmas.",
+    "token_length": 50,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9973729848861694,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 5777,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00031925979419611394,
+      0.9973729848861694,
+      0.0014533550711348653,
+      0.0008543834555894136
+    ],
+    "seed": 43,
+    "text": "Activities Slowly Resume in Florida Schools Hit Hard by Storm The Lemon Bay Manta Rays were not going to let a hurricane get in the way of football. On Friday, they headed to the practice field for the first time in eight ",
+    "token_length": 52,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9971816539764404,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 95814,
+    "length_bin": "(64.0, 128.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0026363253127783537,
+      1.3807172763335984e-05,
+      0.9971816539764404,
+      0.00016820579185150564
+    ],
+    "seed": 43,
+    "text": "FedEx, New York Life Press Bush on Trade as China #39;s Power Grows US companies such as FedEx Corp. and New York Life Insurance Co. are pleading with President George W. Bush to start discussions on a Pacific Rim free-trade bloc as he heads to this weekend #39;s regional economic summit.",
+    "token_length": 69,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9970393776893616,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 82008,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0001230444322573021,
+      0.9970393776893616,
+      0.002765150275081396,
+      7.233409996842965e-05
+    ],
+    "seed": 43,
+    "text": "A national league The Red Sox are the newest champions to grace the cover of a Wheaties box. But with what the team was paid for the deal, it couldn't even buy a box of Wheaties.",
+    "token_length": 44,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9966643452644348,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.002064166823402047,
+      0.9966643452644348,
+      0.0011135343229398131,
+      0.00015793275088071823
+    ],
+    "seed": 43,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9962002635002136,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 34392,
+    "length_bin": "(64.0, 128.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.00042245315853506327,
+      8.631804121250752e-06,
+      0.0033685932867228985,
+      0.9962002635002136
+    ],
+    "seed": 43,
+    "text": "Sony's Smaller PS2 to Debut in U.S., Europe on Nov 1 (Reuters) Reuters - Japan's Sony Corp. said on Tuesday it\\would launch a new version of its popular PlayStation 2 game\\console in the United States and Europe on Nov. 1 at a price of\\ #36;149 and 149 euros ( #36;181) respectively.",
+    "token_length": 79,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9959176182746887,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 19509,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0023555858060717583,
+      0.00041578561649657786,
+      0.0013110809959471226,
+      0.9959176182746887
+    ],
+    "seed": 43,
+    "text": "Pay phones have become an old-fashioned hang-up There are 1.1 million fossils in the collection of Harvard's Museum of Natural History: invertebrate, vertebrate, and one of more recent origin. Insert 50 cents, and it lets you make a phone call.",
+    "token_length": 58,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9957185387611389,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 77820,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.004231375642120838,
+      8.901501132640988e-06,
+      0.9957185387611389,
+      4.11601213272661e-05
+    ],
+    "seed": 43,
+    "text": "* Prospects of tighter monetary policy played down Japan #39;s central bank yesterday predicted the economy would shift into inflation for the first time since 1997 during the next fiscal year, though it strongly signalled that this would not trigger a tightening of monetary policy.",
+    "token_length": 54,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9999291896820068,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9999291896820068,
+      2.190631448684144e-06,
+      3.676337655633688e-05,
+      3.194057717337273e-05
+    ],
+    "seed": 44,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9996065497398376,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.000219915178604424,
+      0.9996065497398376,
+      0.0001499691279605031,
+      2.354390744585544e-05
+    ],
+    "seed": 44,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9991769194602966,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 5777,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00022679854009766132,
+      0.9991769194602966,
+      0.0004475327441468835,
+      0.0001487381086917594
+    ],
+    "seed": 44,
+    "text": "Activities Slowly Resume in Florida Schools Hit Hard by Storm The Lemon Bay Manta Rays were not going to let a hurricane get in the way of football. On Friday, they headed to the practice field for the first time in eight ",
+    "token_length": 52,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9987441301345825,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 116477,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00032473320607095957,
+      0.9987441301345825,
+      0.0008422938990406692,
+      8.877712389221415e-05
+    ],
+    "seed": 44,
+    "text": "An Effort at a Union Comes Up a Loser at the Track A former exercise rider at Santa Anita stables in California had hoped to organize a strike by the stable hands just before the racing season resumed the morning after Christmas.",
+    "token_length": 50,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9973297119140625,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0018086512573063374,
+      0.9973297119140625,
+      0.0007658311515115201,
+      9.585500811226666e-05
+    ],
+    "seed": 44,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9962416887283325,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 57417,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0036353617906570435,
+      0.9962416887283325,
+      9.280450467485934e-05,
+      3.012920933542773e-05
+    ],
+    "seed": 44,
+    "text": "Canas Wins on Opening Day at CA Trophy Sixth-seeded Guillermo Canas of Argentina beat wild card Julian Knowle of Austria 6-2, 6-4 Monday on the first day of the CA Trophy.",
+    "token_length": 47,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9958409667015076,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 43025,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0037492518313229084,
+      7.571436435682699e-05,
+      0.0003340674447827041,
+      0.9958409667015076
+    ],
+    "seed": 44,
+    "text": "X-Prize craft set for space shot The race for the \\$10m Ansari X-Prize begins in earnest on Wednesday as SpaceShipOne prepares to rocket to more than 100km above the Earth.",
+    "token_length": 48,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9950855374336243,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 19509,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0025849435478448868,
+      0.00037826085463166237,
+      0.001951218000613153,
+      0.9950855374336243
+    ],
+    "seed": 44,
+    "text": "Pay phones have become an old-fashioned hang-up There are 1.1 million fossils in the collection of Harvard's Museum of Natural History: invertebrate, vertebrate, and one of more recent origin. Insert 50 cents, and it lets you make a phone call.",
+    "token_length": 58,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9945953488349915,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 93756,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0013614986091852188,
+      0.0037665674462914467,
+      0.9945953488349915,
+      0.00027660519117489457
+    ],
+    "seed": 44,
+    "text": "GLAZER HOUNDED WHERE EVER HE GOES Yesterday Deutsche bank were reported to be involved in talks on Monday with the Glazer camp about the possibility of replacing JP Morgan - not any more they ain #39;t.",
+    "token_length": 51,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9944565296173096,
+    "config": "early_only_high",
+    "correct": false,
+    "example_id": 95814,
+    "length_bin": "(64.0, 128.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.005177819170057774,
+      3.2014911994338036e-05,
+      0.9944565296173096,
+      0.00033360300585627556
+    ],
+    "seed": 44,
+    "text": "FedEx, New York Life Press Bush on Trade as China #39;s Power Grows US companies such as FedEx Corp. and New York Life Insurance Co. are pleading with President George W. Bush to start discussions on a Pacific Rim free-trade bloc as he heads to this weekend #39;s regional economic summit.",
+    "token_length": 69,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9998161196708679,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9998161196708679,
+      1.4508019376080483e-05,
+      9.684765245765448e-05,
+      7.253554213093594e-05
+    ],
+    "seed": 42,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9994082450866699,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0004709549539256841,
+      0.9994082450866699,
+      4.8299378249794245e-05,
+      7.250595808727667e-05
+    ],
+    "seed": 42,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9992178678512573,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 116477,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00015588258975185454,
+      0.9992178678512573,
+      0.0005724264774471521,
+      5.3871579439146444e-05
+    ],
+    "seed": 42,
+    "text": "An Effort at a Union Comes Up a Loser at the Track A former exercise rider at Santa Anita stables in California had hoped to organize a strike by the stable hands just before the racing season resumed the morning after Christmas.",
+    "token_length": 50,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9983004927635193,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 5777,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0005393539322540164,
+      0.9983004927635193,
+      0.0006455221446231008,
+      0.000514655199367553
+    ],
+    "seed": 42,
+    "text": "Activities Slowly Resume in Florida Schools Hit Hard by Storm The Lemon Bay Manta Rays were not going to let a hurricane get in the way of football. On Friday, they headed to the practice field for the first time in eight ",
+    "token_length": 52,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9976354837417603,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 45872,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.00054322206415236,
+      0.0007903834921307862,
+      0.9976354837417603,
+      0.0010308544151484966
+    ],
+    "seed": 42,
+    "text": "Johnson Will Retire Nov. 1 As CACI #39;s No. 2 Executive The Arlington government contractor said in a statement that the 58-year-old Johnson, its second in command, is leaving  quot;to pursue personal interests and spend more time with his family and ",
+    "token_length": 60,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9973057508468628,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0013813014375045896,
+      0.9973057508468628,
+      0.0010969761060550809,
+      0.00021600739273708314
+    ],
+    "seed": 42,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9971880316734314,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 77820,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.002779099391773343,
+      5.755722668254748e-06,
+      0.9971880316734314,
+      2.703330756048672e-05
+    ],
+    "seed": 42,
+    "text": "* Prospects of tighter monetary policy played down Japan #39;s central bank yesterday predicted the economy would shift into inflation for the first time since 1997 during the next fiscal year, though it strongly signalled that this would not trigger a tightening of monetary policy.",
+    "token_length": 54,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9959098100662231,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 95814,
+    "length_bin": "(64.0, 128.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.003778918879106641,
+      9.477418643655255e-06,
+      0.9959098100662231,
+      0.0003018256393261254
+    ],
+    "seed": 42,
+    "text": "FedEx, New York Life Press Bush on Trade as China #39;s Power Grows US companies such as FedEx Corp. and New York Life Insurance Co. are pleading with President George W. Bush to start discussions on a Pacific Rim free-trade bloc as he heads to this weekend #39;s regional economic summit.",
+    "token_length": 69,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9943392872810364,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 57417,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00553267914801836,
+      0.9943392872810364,
+      5.360855720937252e-05,
+      7.442812056979164e-05
+    ],
+    "seed": 42,
+    "text": "Canas Wins on Opening Day at CA Trophy Sixth-seeded Guillermo Canas of Argentina beat wild card Julian Knowle of Austria 6-2, 6-4 Monday on the first day of the CA Trophy.",
+    "token_length": 47,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9942988157272339,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 83464,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9942988157272339,
+      8.350262760359328e-06,
+      0.005299766547977924,
+      0.000393018068280071
+    ],
+    "seed": 42,
+    "text": "Dutch unions, employers and government reach agreement on austerity measures (AFP) AFP - Dutch unions, employers' organisations and the government reached an agreement on the government's hotly contested austerity and reform plans.",
+    "token_length": 44,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9998570680618286,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9998570680618286,
+      6.143334303487791e-06,
+      8.614161924924701e-05,
+      5.064004290034063e-05
+    ],
+    "seed": 43,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9993557333946228,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0004511234874371439,
+      0.9993557333946228,
+      0.00011229351366637275,
+      8.08819750091061e-05
+    ],
+    "seed": 43,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9989967942237854,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 116477,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0003567398525774479,
+      0.9989967942237854,
+      0.0005656324210576713,
+      8.085292938631028e-05
+    ],
+    "seed": 43,
+    "text": "An Effort at a Union Comes Up a Loser at the Track A former exercise rider at Santa Anita stables in California had hoped to organize a strike by the stable hands just before the racing season resumed the morning after Christmas.",
+    "token_length": 50,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9979535341262817,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 5777,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0008889353484846652,
+      0.9979535341262817,
+      0.0005968029727227986,
+      0.0005606445483863354
+    ],
+    "seed": 43,
+    "text": "Activities Slowly Resume in Florida Schools Hit Hard by Storm The Lemon Bay Manta Rays were not going to let a hurricane get in the way of football. On Friday, they headed to the practice field for the first time in eight ",
+    "token_length": 52,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9975767731666565,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 45872,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0014765437226742506,
+      0.00014393104356713593,
+      0.9975767731666565,
+      0.0008027829462662339
+    ],
+    "seed": 43,
+    "text": "Johnson Will Retire Nov. 1 As CACI #39;s No. 2 Executive The Arlington government contractor said in a statement that the 58-year-old Johnson, its second in command, is leaving  quot;to pursue personal interests and spend more time with his family and ",
+    "token_length": 60,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9971529245376587,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 84298,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9971529245376587,
+      0.0002816836058627814,
+      0.0012525941710919142,
+      0.0013127073179930449
+    ],
+    "seed": 43,
+    "text": "Netherlands brings me luck: Manmohan Singh: World News: The Hague, Nov 8 : Indian Prime Minister Manmohan Singh says a visit to the Netherlands brought him luck. It was on his return from a visit to this country in 1991 that he was called upon to ",
+    "token_length": 61,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9960028529167175,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0024116537533700466,
+      0.9960028529167175,
+      0.001406705123372376,
+      0.0001788424706319347
+    ],
+    "seed": 43,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9959650039672852,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 19509,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.00203073862940073,
+      0.0002260694745928049,
+      0.0017781741917133331,
+      0.9959650039672852
+    ],
+    "seed": 43,
+    "text": "Pay phones have become an old-fashioned hang-up There are 1.1 million fossils in the collection of Harvard's Museum of Natural History: invertebrate, vertebrate, and one of more recent origin. Insert 50 cents, and it lets you make a phone call.",
+    "token_length": 58,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9958913326263428,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 43025,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0038177960086613894,
+      2.6579587938613258e-05,
+      0.0002642824547365308,
+      0.9958913326263428
+    ],
+    "seed": 43,
+    "text": "X-Prize craft set for space shot The race for the \\$10m Ansari X-Prize begins in earnest on Wednesday as SpaceShipOne prepares to rocket to more than 100km above the Earth.",
+    "token_length": 48,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9956802129745483,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 95814,
+    "length_bin": "(64.0, 128.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.003559560514986515,
+      1.3362221579882316e-05,
+      0.9956802129745483,
+      0.0007468534167855978
+    ],
+    "seed": 43,
+    "text": "FedEx, New York Life Press Bush on Trade as China #39;s Power Grows US companies such as FedEx Corp. and New York Life Insurance Co. are pleading with President George W. Bush to start discussions on a Pacific Rim free-trade bloc as he heads to this weekend #39;s regional economic summit.",
+    "token_length": 69,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9998413324356079,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9998413324356079,
+      7.765779628243763e-06,
+      7.367966463789344e-05,
+      7.721562724327669e-05
+    ],
+    "seed": 44,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9991937279701233,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00060695456340909,
+      0.9991937279701233,
+      0.00012331029574852437,
+      7.596927753183991e-05
+    ],
+    "seed": 44,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.998981773853302,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 116477,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00042695534648373723,
+      0.998981773853302,
+      0.0005231166142039001,
+      6.808397301938385e-05
+    ],
+    "seed": 44,
+    "text": "An Effort at a Union Comes Up a Loser at the Track A former exercise rider at Santa Anita stables in California had hoped to organize a strike by the stable hands just before the racing season resumed the morning after Christmas.",
+    "token_length": 50,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9983534812927246,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 84298,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9983534812927246,
+      0.0001657926186453551,
+      0.0007201702683232725,
+      0.0007606514263898134
+    ],
+    "seed": 44,
+    "text": "Netherlands brings me luck: Manmohan Singh: World News: The Hague, Nov 8 : Indian Prime Minister Manmohan Singh says a visit to the Netherlands brought him luck. It was on his return from a visit to this country in 1991 that he was called upon to ",
+    "token_length": 61,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9980857372283936,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 5777,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0004948325222358108,
+      0.9980857372283936,
+      0.0009688350837677717,
+      0.0004505501710809767
+    ],
+    "seed": 44,
+    "text": "Activities Slowly Resume in Florida Schools Hit Hard by Storm The Lemon Bay Manta Rays were not going to let a hurricane get in the way of football. On Friday, they headed to the practice field for the first time in eight ",
+    "token_length": 52,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9966022968292236,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 45872,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0009749826858751476,
+      0.0008339468040503561,
+      0.9966022968292236,
+      0.0015887469053268433
+    ],
+    "seed": 44,
+    "text": "Johnson Will Retire Nov. 1 As CACI #39;s No. 2 Executive The Arlington government contractor said in a statement that the 58-year-old Johnson, its second in command, is leaving  quot;to pursue personal interests and spend more time with his family and ",
+    "token_length": 60,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9962350726127625,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.002771025989204645,
+      0.9962350726127625,
+      0.000833639467600733,
+      0.00016035072621889412
+    ],
+    "seed": 44,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9961435794830322,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 19509,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0019918179605156183,
+      0.00022611001622863114,
+      0.0016384246991947293,
+      0.9961435794830322
+    ],
+    "seed": 44,
+    "text": "Pay phones have become an old-fashioned hang-up There are 1.1 million fossils in the collection of Harvard's Museum of Natural History: invertebrate, vertebrate, and one of more recent origin. Insert 50 cents, and it lets you make a phone call.",
+    "token_length": 58,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9947444200515747,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 93756,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.004399387165904045,
+      0.0006042518652975559,
+      0.9947444200515747,
+      0.0002518896362744272
+    ],
+    "seed": 44,
+    "text": "GLAZER HOUNDED WHERE EVER HE GOES Yesterday Deutsche bank were reported to be involved in talks on Monday with the Glazer camp about the possibility of replacing JP Morgan - not any more they ain #39;t.",
+    "token_length": 51,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9943234920501709,
+    "config": "early_only_low",
+    "correct": false,
+    "example_id": 103084,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0011109189363196492,
+      5.445190618047491e-05,
+      0.004511162173002958,
+      0.9943234920501709
+    ],
+    "seed": 44,
+    "text": "A video game guide for the holidays Ratchet and Clank: Up Your Arsenal ( Sony ) System: Playstation 2",
+    "token_length": 26,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9999209642410278,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9999209642410278,
+      4.6375280362553895e-06,
+      4.6837376430630684e-05,
+      2.7534275432117283e-05
+    ],
+    "seed": 42,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9995219707489014,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00038593055796809494,
+      0.9995219707489014,
+      7.138997170841321e-05,
+      2.0775665689143352e-05
+    ],
+    "seed": 42,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9994076490402222,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 116477,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00018660248315427452,
+      0.9994076490402222,
+      0.00036250671837478876,
+      4.3295251089148223e-05
+    ],
+    "seed": 42,
+    "text": "An Effort at a Union Comes Up a Loser at the Track A former exercise rider at Santa Anita stables in California had hoped to organize a strike by the stable hands just before the racing season resumed the morning after Christmas.",
+    "token_length": 50,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9988836646080017,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 5777,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0003430345095694065,
+      0.9988836646080017,
+      0.00041377864545211196,
+      0.00035949706216342747
+    ],
+    "seed": 42,
+    "text": "Activities Slowly Resume in Florida Schools Hit Hard by Storm The Lemon Bay Manta Rays were not going to let a hurricane get in the way of football. On Friday, they headed to the practice field for the first time in eight ",
+    "token_length": 52,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.997329592704773,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 77820,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0026315718423575163,
+      6.322322406049352e-06,
+      0.997329592704773,
+      3.2613017538096756e-05
+    ],
+    "seed": 42,
+    "text": "* Prospects of tighter monetary policy played down Japan #39;s central bank yesterday predicted the economy would shift into inflation for the first time since 1997 during the next fiscal year, though it strongly signalled that this would not trigger a tightening of monetary policy.",
+    "token_length": 54,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9971222281455994,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 45872,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.00030935939867049456,
+      0.0012140184408053756,
+      0.9971222281455994,
+      0.0013543354580178857
+    ],
+    "seed": 42,
+    "text": "Johnson Will Retire Nov. 1 As CACI #39;s No. 2 Executive The Arlington government contractor said in a statement that the 58-year-old Johnson, its second in command, is leaving  quot;to pursue personal interests and spend more time with his family and ",
+    "token_length": 60,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9970797896385193,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0020014930050820112,
+      0.9970797896385193,
+      0.000815018720459193,
+      0.00010361799650127068
+    ],
+    "seed": 42,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9966667294502258,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 19509,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.002275921870023012,
+      0.00022979134519118816,
+      0.0008275104337371886,
+      0.9966667294502258
+    ],
+    "seed": 42,
+    "text": "Pay phones have become an old-fashioned hang-up There are 1.1 million fossils in the collection of Harvard's Museum of Natural History: invertebrate, vertebrate, and one of more recent origin. Insert 50 cents, and it lets you make a phone call.",
+    "token_length": 58,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9957870841026306,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 95814,
+    "length_bin": "(64.0, 128.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.003906015772372484,
+      1.6631338439765386e-05,
+      0.9957870841026306,
+      0.00029022712260484695
+    ],
+    "seed": 42,
+    "text": "FedEx, New York Life Press Bush on Trade as China #39;s Power Grows US companies such as FedEx Corp. and New York Life Insurance Co. are pleading with President George W. Bush to start discussions on a Pacific Rim free-trade bloc as he heads to this weekend #39;s regional economic summit.",
+    "token_length": 69,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.995785653591156,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 93756,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0012905835174024105,
+      0.0026793205179274082,
+      0.995785653591156,
+      0.00024439539993181825
+    ],
+    "seed": 42,
+    "text": "GLAZER HOUNDED WHERE EVER HE GOES Yesterday Deutsche bank were reported to be involved in talks on Monday with the Glazer camp about the possibility of replacing JP Morgan - not any more they ain #39;t.",
+    "token_length": 51,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9998831748962402,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9998831748962402,
+      3.844500952254748e-06,
+      6.761509575881064e-05,
+      4.539462679531425e-05
+    ],
+    "seed": 43,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9996203184127808,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00021991821995470673,
+      0.9996203184127808,
+      8.612122474005446e-05,
+      7.36633810447529e-05
+    ],
+    "seed": 43,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9991080164909363,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 116477,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00017118471441790462,
+      0.9991080164909363,
+      0.0006261676317080855,
+      9.453717939322814e-05
+    ],
+    "seed": 43,
+    "text": "An Effort at a Union Comes Up a Loser at the Track A former exercise rider at Santa Anita stables in California had hoped to organize a strike by the stable hands just before the racing season resumed the morning after Christmas.",
+    "token_length": 50,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9990869760513306,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0004171087930444628,
+      0.9990869760513306,
+      0.00045453940401785076,
+      4.129936496610753e-05
+    ],
+    "seed": 43,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9988051652908325,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 5777,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00021973888215143234,
+      0.9988051652908325,
+      0.0006928943912498653,
+      0.00028215034399181604
+    ],
+    "seed": 43,
+    "text": "Activities Slowly Resume in Florida Schools Hit Hard by Storm The Lemon Bay Manta Rays were not going to let a hurricane get in the way of football. On Friday, they headed to the practice field for the first time in eight ",
+    "token_length": 52,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9981223940849304,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 45872,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0003564275975804776,
+      0.0007486852700822055,
+      0.9981223940849304,
+      0.0007724511087872088
+    ],
+    "seed": 43,
+    "text": "Johnson Will Retire Nov. 1 As CACI #39;s No. 2 Executive The Arlington government contractor said in a statement that the 58-year-old Johnson, its second in command, is leaving  quot;to pursue personal interests and spend more time with his family and ",
+    "token_length": 60,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.997307538986206,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 95814,
+    "length_bin": "(64.0, 128.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.002258008113130927,
+      1.1447993529145606e-05,
+      0.997307538986206,
+      0.0004229227197356522
+    ],
+    "seed": 43,
+    "text": "FedEx, New York Life Press Bush on Trade as China #39;s Power Grows US companies such as FedEx Corp. and New York Life Insurance Co. are pleading with President George W. Bush to start discussions on a Pacific Rim free-trade bloc as he heads to this weekend #39;s regional economic summit.",
+    "token_length": 69,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.99709153175354,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 47709,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00047913045273162425,
+      0.99709153175354,
+      0.002250365447252989,
+      0.00017903796106111258
+    ],
+    "seed": 43,
+    "text": "Conway or the highway What a shame that Larry Ellison and Craig Conway never got the chance to reunite for that highly anticipated exit interview. It would have been a blockbuster on pay-per-view.",
+    "token_length": 46,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9966275095939636,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 82008,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00022271265333984047,
+      0.9966275095939636,
+      0.0030445754528045654,
+      0.00010520200885366648
+    ],
+    "seed": 43,
+    "text": "A national league The Red Sox are the newest champions to grace the cover of a Wheaties box. But with what the team was paid for the deal, it couldn't even buy a box of Wheaties.",
+    "token_length": 44,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9964842796325684,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 43025,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.003221536288037896,
+      6.791375926695764e-05,
+      0.00022618734510615468,
+      0.9964842796325684
+    ],
+    "seed": 43,
+    "text": "X-Prize craft set for space shot The race for the \\$10m Ansari X-Prize begins in earnest on Wednesday as SpaceShipOne prepares to rocket to more than 100km above the Earth.",
+    "token_length": 48,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9998688697814941,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9998688697814941,
+      4.494612312555546e-06,
+      6.656586629105732e-05,
+      6.013724851072766e-05
+    ],
+    "seed": 44,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9991729855537415,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0006770926993340254,
+      0.9991729855537415,
+      9.163453796645626e-05,
+      5.8246452681487426e-05
+    ],
+    "seed": 44,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9990748167037964,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 116477,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00045809883158653975,
+      0.9990748167037964,
+      0.00042699510231614113,
+      4.002822606707923e-05
+    ],
+    "seed": 44,
+    "text": "An Effort at a Union Comes Up a Loser at the Track A former exercise rider at Santa Anita stables in California had hoped to organize a strike by the stable hands just before the racing season resumed the morning after Christmas.",
+    "token_length": 50,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9984012246131897,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 5777,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0006405633757822216,
+      0.9984012246131897,
+      0.0005787007394246757,
+      0.0003795212251134217
+    ],
+    "seed": 44,
+    "text": "Activities Slowly Resume in Florida Schools Hit Hard by Storm The Lemon Bay Manta Rays were not going to let a hurricane get in the way of football. On Friday, they headed to the practice field for the first time in eight ",
+    "token_length": 52,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9972233772277832,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 45872,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.00025251737679354846,
+      0.0016147717833518982,
+      0.9972233772277832,
+      0.0009093499975278974
+    ],
+    "seed": 44,
+    "text": "Johnson Will Retire Nov. 1 As CACI #39;s No. 2 Executive The Arlington government contractor said in a statement that the 58-year-old Johnson, its second in command, is leaving  quot;to pursue personal interests and spend more time with his family and ",
+    "token_length": 60,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9964185953140259,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 84298,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9964185953140259,
+      0.00040005825576372445,
+      0.0022798036225140095,
+      0.0009015452233143151
+    ],
+    "seed": 44,
+    "text": "Netherlands brings me luck: Manmohan Singh: World News: The Hague, Nov 8 : Indian Prime Minister Manmohan Singh says a visit to the Netherlands brought him luck. It was on his return from a visit to this country in 1991 that he was called upon to ",
+    "token_length": 61,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9959971904754639,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.003312051063403487,
+      0.9959971904754639,
+      0.0005639340379275382,
+      0.00012681758380495012
+    ],
+    "seed": 44,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9958828687667847,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 95814,
+    "length_bin": "(64.0, 128.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0037275045178830624,
+      2.2734529920853674e-05,
+      0.9958828687667847,
+      0.00036691673449240625
+    ],
+    "seed": 44,
+    "text": "FedEx, New York Life Press Bush on Trade as China #39;s Power Grows US companies such as FedEx Corp. and New York Life Insurance Co. are pleading with President George W. Bush to start discussions on a Pacific Rim free-trade bloc as he heads to this weekend #39;s regional economic summit.",
+    "token_length": 69,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9955577254295349,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 19509,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0021356516517698765,
+      0.000212285784073174,
+      0.0020943444687873125,
+      0.9955577254295349
+    ],
+    "seed": 44,
+    "text": "Pay phones have become an old-fashioned hang-up There are 1.1 million fossils in the collection of Harvard's Museum of Natural History: invertebrate, vertebrate, and one of more recent origin. Insert 50 cents, and it lets you make a phone call.",
+    "token_length": 58,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.994504988193512,
+    "config": "early_only_medium",
+    "correct": false,
+    "example_id": 93756,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.004076239187270403,
+      0.0011463925475254655,
+      0.994504988193512,
+      0.000272292090812698
+    ],
+    "seed": 44,
+    "text": "GLAZER HOUNDED WHERE EVER HE GOES Yesterday Deutsche bank were reported to be involved in talks on Monday with the Glazer camp about the possibility of replacing JP Morgan - not any more they ain #39;t.",
+    "token_length": 51,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9998094439506531,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9998094439506531,
+      1.2216896720929071e-05,
+      7.842908962629735e-05,
+      9.992125706048682e-05
+    ],
+    "seed": 42,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9986974596977234,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 33248,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0010647093877196312,
+      0.9986974596977234,
+      9.159092587651685e-05,
+      0.00014636186824645847
+    ],
+    "seed": 42,
+    "text": "Golf: Langer mulls 2006 captaincy Bernhard Langer is not ruling out staying on as Europe's Ryder Cup captain for the 2006 event in Ireland.",
+    "token_length": 36,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9985081553459167,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0014721606858074665,
+      0.9985081553459167,
+      9.209795280185062e-06,
+      1.0436064258101396e-05
+    ],
+    "seed": 42,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9966412782669067,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 64022,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.00012299530499149114,
+      1.0313784741811105e-06,
+      0.003234654664993286,
+      0.9966412782669067
+    ],
+    "seed": 42,
+    "text": "Google #39;s new PC search tool poses risks People who use public or workplace computers for e-mail, instant messaging and Web searching have a new security risk to worry about: Google #39;s free new tool that indexes a PC #39;s contents for quickly locating data.",
+    "token_length": 61,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9964473843574524,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 7275,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9964473843574524,
+      0.0006752456538379192,
+      0.002548350254073739,
+      0.0003290884487796575
+    ],
+    "seed": 42,
+    "text": "Referendum confirmed, Chvez looks ahead CARACAS - Venezuelan leader Hugo Chvez urged his foes to accept their defeat and move on yesterday, after an audit of last week #39;s recall referendum confirmed the president #39;s victory.",
+    "token_length": 55,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9945064187049866,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 100363,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0011111233616247773,
+      1.5603603969793767e-05,
+      0.004366771318018436,
+      0.9945064187049866
+    ],
+    "seed": 42,
+    "text": "Hi-tech tools fuel phishing boom Reports suggest phishing gangs are turning to automatic tools to mount more attacks than ever.",
+    "token_length": 27,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9936794638633728,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 74025,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0010108480928465724,
+      8.08831009635469e-06,
+      0.005301639903336763,
+      0.9936794638633728
+    ],
+    "seed": 42,
+    "text": "Apple unveils photo-display iPod Apple introduces an iPod capable of storing and displaying photos in an effort to stay ahead in the market for digital music players.",
+    "token_length": 33,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9931398034095764,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 41998,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.005293588619679213,
+      0.9931398034095764,
+      0.0004483175289351493,
+      0.0011182992020621896
+    ],
+    "seed": 42,
+    "text": "Football: Liverpool v Olympiakos Liverpool coach Rafael Benitez is wary of Olympiakos duo Giovanni and Rivaldo.",
+    "token_length": 32,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9927595853805542,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 104031,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.006807784084230661,
+      0.9927595853805542,
+      0.00019274513761047274,
+      0.0002398752112640068
+    ],
+    "seed": 42,
+    "text": "Top clubs 'should run UK football' Large football clubs should not be concerned about those struggling at the lower end of the leagues, says Newcastle United chairman Freddy Shepherd.",
+    "token_length": 36,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9923979640007019,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 35567,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      2.449586827424355e-05,
+      4.7018900772854977e-07,
+      0.007577051408588886,
+      0.9923979640007019
+    ],
+    "seed": 42,
+    "text": "PeopleSoft goes a bundle on IBM PeopleSoft will include free copies of IBM #39;s WebSphere middleware products with every set of its applications sold. Both companies will market the joint products and will collaborate to improve future interoperability.",
+    "token_length": 52,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9996927976608276,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9996927976608276,
+      1.5202398572000675e-05,
+      0.00014200016448739916,
+      0.00014998207916505635
+    ],
+    "seed": 43,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9986530542373657,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0013249933253973722,
+      0.9986530542373657,
+      1.0116448720509652e-05,
+      1.1827327398350462e-05
+    ],
+    "seed": 43,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9983181953430176,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 33248,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0013881154591217637,
+      0.9983181953430176,
+      8.736347808735445e-05,
+      0.000206324941245839
+    ],
+    "seed": 43,
+    "text": "Golf: Langer mulls 2006 captaincy Bernhard Langer is not ruling out staying on as Europe's Ryder Cup captain for the 2006 event in Ireland.",
+    "token_length": 36,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.997849702835083,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 64022,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      9.441811562282965e-05,
+      1.2851274959757575e-06,
+      0.002054547891020775,
+      0.997849702835083
+    ],
+    "seed": 43,
+    "text": "Google #39;s new PC search tool poses risks People who use public or workplace computers for e-mail, instant messaging and Web searching have a new security risk to worry about: Google #39;s free new tool that indexes a PC #39;s contents for quickly locating data.",
+    "token_length": 61,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9949495792388916,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 7275,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9949495792388916,
+      0.000981000019237399,
+      0.00356042361818254,
+      0.0005089360638521612
+    ],
+    "seed": 43,
+    "text": "Referendum confirmed, Chvez looks ahead CARACAS - Venezuelan leader Hugo Chvez urged his foes to accept their defeat and move on yesterday, after an audit of last week #39;s recall referendum confirmed the president #39;s victory.",
+    "token_length": 55,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9949445128440857,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 100363,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0007521548541262746,
+      1.4664684385934379e-05,
+      0.004288644064217806,
+      0.9949445128440857
+    ],
+    "seed": 43,
+    "text": "Hi-tech tools fuel phishing boom Reports suggest phishing gangs are turning to automatic tools to mount more attacks than ever.",
+    "token_length": 27,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9939776659011841,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 32812,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0005761367501690984,
+      1.2801407365259365e-06,
+      0.005444922484457493,
+      0.9939776659011841
+    ],
+    "seed": 43,
+    "text": "Microsoft Expands Sharing of Source Code SEATTLE - Microsoft Corp. is expanding a program to give government organizations access to some of its tightly guarded software blueprints amid growing competition from rivals who make such source code freely available...",
+    "token_length": 48,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9937927722930908,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 74025,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0006527270306833088,
+      8.610943950770888e-06,
+      0.005545862950384617,
+      0.9937927722930908
+    ],
+    "seed": 43,
+    "text": "Apple unveils photo-display iPod Apple introduces an iPod capable of storing and displaying photos in an effort to stay ahead in the market for digital music players.",
+    "token_length": 33,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9937441945075989,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 35567,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      1.4196352822182234e-05,
+      4.4230085904928274e-07,
+      0.006241168361157179,
+      0.9937441945075989
+    ],
+    "seed": 43,
+    "text": "PeopleSoft goes a bundle on IBM PeopleSoft will include free copies of IBM #39;s WebSphere middleware products with every set of its applications sold. Both companies will market the joint products and will collaborate to improve future interoperability.",
+    "token_length": 52,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9935507774353027,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 42033,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0005495173973031342,
+      2.065155240416061e-05,
+      0.005879092495888472,
+      0.9935507774353027
+    ],
+    "seed": 43,
+    "text": "Antispam effort dealt setback A row over intellectual property claims from Microsoft Corp. has dealt a fatal blow to an ambitious effort by Internet engineers to create a technical standard for curbing junk e-mail.",
+    "token_length": 44,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9997957348823547,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9997957348823547,
+      1.240911387867527e-05,
+      8.95676130312495e-05,
+      0.0001022894139168784
+    ],
+    "seed": 44,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9985711574554443,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 33248,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0012543756747618318,
+      0.9985711574554443,
+      6.912771641509607e-05,
+      0.00010540717630647123
+    ],
+    "seed": 44,
+    "text": "Golf: Langer mulls 2006 captaincy Bernhard Langer is not ruling out staying on as Europe's Ryder Cup captain for the 2006 event in Ireland.",
+    "token_length": 36,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9982274174690247,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0017545827431604266,
+      0.9982274174690247,
+      1.0112136806128547e-05,
+      7.875340088503435e-06
+    ],
+    "seed": 44,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9972304701805115,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 64022,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.00014729313261341304,
+      1.206516344609554e-06,
+      0.0026210518553853035,
+      0.9972304701805115
+    ],
+    "seed": 44,
+    "text": "Google #39;s new PC search tool poses risks People who use public or workplace computers for e-mail, instant messaging and Web searching have a new security risk to worry about: Google #39;s free new tool that indexes a PC #39;s contents for quickly locating data.",
+    "token_length": 61,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9964224696159363,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 7275,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9964224696159363,
+      0.0006752288318239152,
+      0.0025783253367990255,
+      0.00032397834002040327
+    ],
+    "seed": 44,
+    "text": "Referendum confirmed, Chvez looks ahead CARACAS - Venezuelan leader Hugo Chvez urged his foes to accept their defeat and move on yesterday, after an audit of last week #39;s recall referendum confirmed the president #39;s victory.",
+    "token_length": 55,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9946197271347046,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 100363,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0008790711290203035,
+      1.942121161846444e-05,
+      0.004481764510273933,
+      0.9946197271347046
+    ],
+    "seed": 44,
+    "text": "Hi-tech tools fuel phishing boom Reports suggest phishing gangs are turning to automatic tools to mount more attacks than ever.",
+    "token_length": 27,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9930758476257324,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 35567,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      2.0006602426292375e-05,
+      5.167543690731691e-07,
+      0.006903697270900011,
+      0.9930758476257324
+    ],
+    "seed": 44,
+    "text": "PeopleSoft goes a bundle on IBM PeopleSoft will include free copies of IBM #39;s WebSphere middleware products with every set of its applications sold. Both companies will market the joint products and will collaborate to improve future interoperability.",
+    "token_length": 52,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9928275942802429,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 104031,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.006742087192833424,
+      0.9928275942802429,
+      0.00022186349087860435,
+      0.0002084214793285355
+    ],
+    "seed": 44,
+    "text": "Top clubs 'should run UK football' Large football clubs should not be concerned about those struggling at the lower end of the leagues, says Newcastle United chairman Freddy Shepherd.",
+    "token_length": 36,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9927569031715393,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 119021,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9927569031715393,
+      0.00046965156798250973,
+      0.0058173066936433315,
+      0.000956163159571588
+    ],
+    "seed": 44,
+    "text": "Turkey-EU talks stall over Cyprus Intensive talks aim to end a stalemate over an EU demand that Turkey recognise Cyprus before accession.",
+    "token_length": 31,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9925289154052734,
+    "config": "head_only",
+    "correct": false,
+    "example_id": 41998,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.006035852245986462,
+      0.9925289154052734,
+      0.00040162200457416475,
+      0.001033621490933001
+    ],
+    "seed": 44,
+    "text": "Football: Liverpool v Olympiakos Liverpool coach Rafael Benitez is wary of Olympiakos duo Giovanni and Rivaldo.",
+    "token_length": 32,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.999884843826294,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.999884843826294,
+      6.143504833744373e-06,
+      4.3998054024996236e-05,
+      6.502491305582225e-05
+    ],
+    "seed": 42,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.999821126461029,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      9.992242848966271e-05,
+      0.999821126461029,
+      6.553072307724506e-05,
+      1.3417792615655344e-05
+    ],
+    "seed": 42,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9990739822387695,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00039490556810051203,
+      0.9990739822387695,
+      0.00045631249668076634,
+      7.47825251892209e-05
+    ],
+    "seed": 42,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9984993934631348,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 5777,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00019385952327866107,
+      0.9984993934631348,
+      0.000666145991999656,
+      0.0006406263564713299
+    ],
+    "seed": 42,
+    "text": "Activities Slowly Resume in Florida Schools Hit Hard by Storm The Lemon Bay Manta Rays were not going to let a hurricane get in the way of football. On Friday, they headed to the practice field for the first time in eight ",
+    "token_length": 52,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9983881711959839,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 116477,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00022310609347186983,
+      0.9983881711959839,
+      0.0012203173246234655,
+      0.00016840931493788958
+    ],
+    "seed": 42,
+    "text": "An Effort at a Union Comes Up a Loser at the Track A former exercise rider at Santa Anita stables in California had hoped to organize a strike by the stable hands just before the racing season resumed the morning after Christmas.",
+    "token_length": 50,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9980132579803467,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 57417,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0019078956684097648,
+      0.9980132579803467,
+      5.817884812131524e-05,
+      2.0744308130815625e-05
+    ],
+    "seed": 42,
+    "text": "Canas Wins on Opening Day at CA Trophy Sixth-seeded Guillermo Canas of Argentina beat wild card Julian Knowle of Austria 6-2, 6-4 Monday on the first day of the CA Trophy.",
+    "token_length": 47,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9976287484169006,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 43025,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0013444785727187991,
+      6.589986878680065e-05,
+      0.0009608553955331445,
+      0.9976287484169006
+    ],
+    "seed": 42,
+    "text": "X-Prize craft set for space shot The race for the \\$10m Ansari X-Prize begins in earnest on Wednesday as SpaceShipOne prepares to rocket to more than 100km above the Earth.",
+    "token_length": 48,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9969178438186646,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 118971,
+    "length_bin": "(64.0, 128.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9969178438186646,
+      5.459398016682826e-05,
+      7.57962407078594e-05,
+      0.002951763104647398
+    ],
+    "seed": 42,
+    "text": "AP Newsbreak: Yushchenko Poisoned by TCDD (AP) AP - Ukrainian opposition leader Viktor Yushchenko was poisoned by TCDD, the most harmful known form of dioxin and a key ingredient of the Vietnam-era herbicide Agent Orange, the scientist who conducted tests on the presidential candidate's blood said Friday.",
+    "token_length": 74,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9967595934867859,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 19509,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.001429943018592894,
+      0.0006968986126594245,
+      0.001113640726543963,
+      0.9967595934867859
+    ],
+    "seed": 42,
+    "text": "Pay phones have become an old-fashioned hang-up There are 1.1 million fossils in the collection of Harvard's Museum of Natural History: invertebrate, vertebrate, and one of more recent origin. Insert 50 cents, and it lets you make a phone call.",
+    "token_length": 58,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9963405132293701,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 17555,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.00021245269454084337,
+      1.8276101400260814e-05,
+      0.9963405132293701,
+      0.0034288126043975353
+    ],
+    "seed": 42,
+    "text": "Starbucks beverage prices to rise by end of the year Starbucks, the largest US chain of coffee shops, plans to raise its beverage prices by year #39;s end to cover higher costs for milk and health insurance amid slowing sales.",
+    "token_length": 49,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9998613595962524,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      5.3070540161570534e-05,
+      0.9998613595962524,
+      7.661627023480833e-05,
+      8.938536666391883e-06
+    ],
+    "seed": 43,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9996287822723389,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9996287822723389,
+      2.2820044250693172e-05,
+      9.912575478665531e-05,
+      0.00024920213036239147
+    ],
+    "seed": 43,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9983178377151489,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00044021554640494287,
+      0.9983178377151489,
+      0.0011067016748711467,
+      0.0001353111583739519
+    ],
+    "seed": 43,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9976835250854492,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 57417,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.002253901679068804,
+      0.9976835250854492,
+      4.5294764277059585e-05,
+      1.7191952792927623e-05
+    ],
+    "seed": 43,
+    "text": "Canas Wins on Opening Day at CA Trophy Sixth-seeded Guillermo Canas of Argentina beat wild card Julian Knowle of Austria 6-2, 6-4 Monday on the first day of the CA Trophy.",
+    "token_length": 47,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9964616894721985,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 5777,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0002192233077948913,
+      0.9964616894721985,
+      0.002047686604782939,
+      0.0012714375043287873
+    ],
+    "seed": 43,
+    "text": "Activities Slowly Resume in Florida Schools Hit Hard by Storm The Lemon Bay Manta Rays were not going to let a hurricane get in the way of football. On Friday, they headed to the practice field for the first time in eight ",
+    "token_length": 52,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9963293671607971,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 19509,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0012812394415959716,
+      0.0006244261749088764,
+      0.0017649817746132612,
+      0.9963293671607971
+    ],
+    "seed": 43,
+    "text": "Pay phones have become an old-fashioned hang-up There are 1.1 million fossils in the collection of Harvard's Museum of Natural History: invertebrate, vertebrate, and one of more recent origin. Insert 50 cents, and it lets you make a phone call.",
+    "token_length": 58,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9957723021507263,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 17555,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.00034464808413758874,
+      1.5142780284804758e-05,
+      0.9957723021507263,
+      0.0038679991848766804
+    ],
+    "seed": 43,
+    "text": "Starbucks beverage prices to rise by end of the year Starbucks, the largest US chain of coffee shops, plans to raise its beverage prices by year #39;s end to cover higher costs for milk and health insurance amid slowing sales.",
+    "token_length": 49,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9957557916641235,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 43025,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.00302414083853364,
+      7.224097498692572e-05,
+      0.001147834351286292,
+      0.9957557916641235
+    ],
+    "seed": 43,
+    "text": "X-Prize craft set for space shot The race for the \\$10m Ansari X-Prize begins in earnest on Wednesday as SpaceShipOne prepares to rocket to more than 100km above the Earth.",
+    "token_length": 48,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.995701014995575,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 79380,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.004173845052719116,
+      3.5205499443691224e-05,
+      0.995701014995575,
+      8.99003935046494e-05
+    ],
+    "seed": 43,
+    "text": "All Eyes On Nigeria As Oil Price Bounces Oil prices bounced higher on Friday after two days of sharp declines that came on the heels of rising inventories of crude in the US and a move by China to cool its economy.",
+    "token_length": 47,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.995112955570221,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 74672,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.004475237336009741,
+      2.8881368052680045e-06,
+      0.995112955570221,
+      0.0004090087313670665
+    ],
+    "seed": 43,
+    "text": "Price drop prompts oil quota call Opec members call for a cut in rampant over-production as prices oil prices plummet amid warmer US weather.",
+    "token_length": 32,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9998358488082886,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9998358488082886,
+      1.2027809134451672e-05,
+      4.068955240654759e-05,
+      0.00011147317127324641
+    ],
+    "seed": 44,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9997153878211975,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00013444610522128642,
+      0.9997153878211975,
+      0.00013871387636754662,
+      1.1475633073132485e-05
+    ],
+    "seed": 44,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9991312623023987,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00037684309063479304,
+      0.9991312623023987,
+      0.0004171272739768028,
+      7.478681072825566e-05
+    ],
+    "seed": 44,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9977311491966248,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 116477,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00031442297040484846,
+      0.9977311491966248,
+      0.00179880834184587,
+      0.0001556506467750296
+    ],
+    "seed": 44,
+    "text": "An Effort at a Union Comes Up a Loser at the Track A former exercise rider at Santa Anita stables in California had hoped to organize a strike by the stable hands just before the racing season resumed the morning after Christmas.",
+    "token_length": 50,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9969555139541626,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 57417,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0029461150988936424,
+      0.9969555139541626,
+      7.346700294874609e-05,
+      2.499589027138427e-05
+    ],
+    "seed": 44,
+    "text": "Canas Wins on Opening Day at CA Trophy Sixth-seeded Guillermo Canas of Argentina beat wild card Julian Knowle of Austria 6-2, 6-4 Monday on the first day of the CA Trophy.",
+    "token_length": 47,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9964250922203064,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 19509,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0014864065451547503,
+      0.0007244166336022317,
+      0.0013640034012496471,
+      0.9964250922203064
+    ],
+    "seed": 44,
+    "text": "Pay phones have become an old-fashioned hang-up There are 1.1 million fossils in the collection of Harvard's Museum of Natural History: invertebrate, vertebrate, and one of more recent origin. Insert 50 cents, and it lets you make a phone call.",
+    "token_length": 58,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9963392019271851,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 43025,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.002739028772339225,
+      4.8151057853829116e-05,
+      0.0008737379685044289,
+      0.9963392019271851
+    ],
+    "seed": 44,
+    "text": "X-Prize craft set for space shot The race for the \\$10m Ansari X-Prize begins in earnest on Wednesday as SpaceShipOne prepares to rocket to more than 100km above the Earth.",
+    "token_length": 48,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9956228137016296,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 41307,
+    "length_bin": "(64.0, 128.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9956228137016296,
+      0.0006143093924038112,
+      0.0032918653450906277,
+      0.00047100736992433667
+    ],
+    "seed": 44,
+    "text": "CORRECTED-CNN producer seized in Gaza In GAZA story headlined  quot;CNN producer seized by armed men in Gaza quot;, please read name in paragraph 3 as ... Ben Wedeman ... instead of ... Ben Wedemen ... and make conform throughout). By Nidal al-Mughrabi. GAZA ",
+    "token_length": 67,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9953271150588989,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 5777,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00045638042502105236,
+      0.9953271150588989,
+      0.0023541892878711224,
+      0.0018623170908540487
+    ],
+    "seed": 44,
+    "text": "Activities Slowly Resume in Florida Schools Hit Hard by Storm The Lemon Bay Manta Rays were not going to let a hurricane get in the way of football. On Friday, they headed to the practice field for the first time in eight ",
+    "token_length": 52,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9952292442321777,
+    "config": "late_only_high",
+    "correct": false,
+    "example_id": 60448,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9952292442321777,
+      0.00032359035685658455,
+      0.0007762529421597719,
+      0.0036708898842334747
+    ],
+    "seed": 44,
+    "text": "Englishman arrested for assaulting child Austin police are working with overseas officials to bring charges against an English man for sexual assault of a child, a second-degree felony.",
+    "token_length": 36,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.999788224697113,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.999788224697113,
+      9.221601430908777e-06,
+      6.708253204124048e-05,
+      0.0001355104468530044
+    ],
+    "seed": 42,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.999669075012207,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00024921217118389904,
+      0.999669075012207,
+      6.813080835854635e-05,
+      1.3627020052808803e-05
+    ],
+    "seed": 42,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9989721775054932,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 116477,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      6.395835953298956e-05,
+      0.9989721775054932,
+      0.0009056227281689644,
+      5.8234745665686205e-05
+    ],
+    "seed": 42,
+    "text": "An Effort at a Union Comes Up a Loser at the Track A former exercise rider at Santa Anita stables in California had hoped to organize a strike by the stable hands just before the racing season resumed the morning after Christmas.",
+    "token_length": 50,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9988784193992615,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0003566975938156247,
+      0.9988784193992615,
+      0.0006560672773048282,
+      0.00010878662578761578
+    ],
+    "seed": 42,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9984986782073975,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 5777,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00032465337426401675,
+      0.9984986782073975,
+      0.0006112895207479596,
+      0.0005653503467328846
+    ],
+    "seed": 42,
+    "text": "Activities Slowly Resume in Florida Schools Hit Hard by Storm The Lemon Bay Manta Rays were not going to let a hurricane get in the way of football. On Friday, they headed to the practice field for the first time in eight ",
+    "token_length": 52,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9959908127784729,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 43025,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0028194745536893606,
+      7.691825885558501e-05,
+      0.0011127818142995238,
+      0.9959908127784729
+    ],
+    "seed": 42,
+    "text": "X-Prize craft set for space shot The race for the \\$10m Ansari X-Prize begins in earnest on Wednesday as SpaceShipOne prepares to rocket to more than 100km above the Earth.",
+    "token_length": 48,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9953749775886536,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 57417,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00457362923771143,
+      0.9953749775886536,
+      3.574819493223913e-05,
+      1.561723001941573e-05
+    ],
+    "seed": 42,
+    "text": "Canas Wins on Opening Day at CA Trophy Sixth-seeded Guillermo Canas of Argentina beat wild card Julian Knowle of Austria 6-2, 6-4 Monday on the first day of the CA Trophy.",
+    "token_length": 47,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9951499104499817,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 17555,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.00043201533844694495,
+      2.9170229026931338e-05,
+      0.9951499104499817,
+      0.004388841334730387
+    ],
+    "seed": 42,
+    "text": "Starbucks beverage prices to rise by end of the year Starbucks, the largest US chain of coffee shops, plans to raise its beverage prices by year #39;s end to cover higher costs for milk and health insurance amid slowing sales.",
+    "token_length": 49,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9947535991668701,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 19509,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.002176014706492424,
+      0.0007175734499469399,
+      0.002352832816541195,
+      0.9947535991668701
+    ],
+    "seed": 42,
+    "text": "Pay phones have become an old-fashioned hang-up There are 1.1 million fossils in the collection of Harvard's Museum of Natural History: invertebrate, vertebrate, and one of more recent origin. Insert 50 cents, and it lets you make a phone call.",
+    "token_length": 58,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9945782423019409,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 28833,
+    "length_bin": "(64.0, 128.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9945782423019409,
+      1.2809142617697944e-06,
+      3.5719582228921354e-05,
+      0.005384738557040691
+    ],
+    "seed": 42,
+    "text": "India Leads World in HIV Cases By RAJESH MAHAPATRA    NEW DELHI (AP) -- India has the world's largest number of HIV-infected people, the head of a top international AIDS-fighting fund said Wednesday, dismissing official figures.    \"I don't believe in the official statistics...",
+    "token_length": 68,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9997757077217102,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0001523565879324451,
+      0.9997757077217102,
+      6.301742541836575e-05,
+      8.93777087185299e-06
+    ],
+    "seed": 43,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.99964439868927,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.99964439868927,
+      2.3179771233117208e-05,
+      0.00010552046296652406,
+      0.00022690463811159134
+    ],
+    "seed": 43,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9987595081329346,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 116477,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00012716930359601974,
+      0.9987595081329346,
+      0.0010523705277591944,
+      6.101649341871962e-05
+    ],
+    "seed": 43,
+    "text": "An Effort at a Union Comes Up a Loser at the Track A former exercise rider at Santa Anita stables in California had hoped to organize a strike by the stable hands just before the racing season resumed the morning after Christmas.",
+    "token_length": 50,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9986949563026428,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0003679528017528355,
+      0.9986949563026428,
+      0.0007549900910817087,
+      0.00018214982992503792
+    ],
+    "seed": 43,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9972257018089294,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 5777,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0003731973993126303,
+      0.9972257018089294,
+      0.0010144555708393455,
+      0.0013865964720025659
+    ],
+    "seed": 43,
+    "text": "Activities Slowly Resume in Florida Schools Hit Hard by Storm The Lemon Bay Manta Rays were not going to let a hurricane get in the way of football. On Friday, they headed to the practice field for the first time in eight ",
+    "token_length": 52,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9955684542655945,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 19509,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0015442894073203206,
+      0.0003904575132764876,
+      0.0024968567304313183,
+      0.9955684542655945
+    ],
+    "seed": 43,
+    "text": "Pay phones have become an old-fashioned hang-up There are 1.1 million fossils in the collection of Harvard's Museum of Natural History: invertebrate, vertebrate, and one of more recent origin. Insert 50 cents, and it lets you make a phone call.",
+    "token_length": 58,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9953729510307312,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 43025,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.003534219693392515,
+      5.623969263979234e-05,
+      0.0010365832131356,
+      0.9953729510307312
+    ],
+    "seed": 43,
+    "text": "X-Prize craft set for space shot The race for the \\$10m Ansari X-Prize begins in earnest on Wednesday as SpaceShipOne prepares to rocket to more than 100km above the Earth.",
+    "token_length": 48,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9950939416885376,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 28833,
+    "length_bin": "(64.0, 128.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9950939416885376,
+      2.180038336518919e-06,
+      7.448461110470816e-05,
+      0.004829351790249348
+    ],
+    "seed": 43,
+    "text": "India Leads World in HIV Cases By RAJESH MAHAPATRA    NEW DELHI (AP) -- India has the world's largest number of HIV-infected people, the head of a top international AIDS-fighting fund said Wednesday, dismissing official figures.    \"I don't believe in the official statistics...",
+    "token_length": 68,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9949023723602295,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 17555,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0005857539945282042,
+      2.0043400581926107e-05,
+      0.9949023723602295,
+      0.004491802304983139
+    ],
+    "seed": 43,
+    "text": "Starbucks beverage prices to rise by end of the year Starbucks, the largest US chain of coffee shops, plans to raise its beverage prices by year #39;s end to cover higher costs for milk and health insurance amid slowing sales.",
+    "token_length": 49,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9945194125175476,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 7275,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9945194125175476,
+      0.00017857609782367945,
+      0.005117819178849459,
+      0.0001842447236413136
+    ],
+    "seed": 43,
+    "text": "Referendum confirmed, Chvez looks ahead CARACAS - Venezuelan leader Hugo Chvez urged his foes to accept their defeat and move on yesterday, after an audit of last week #39;s recall referendum confirmed the president #39;s victory.",
+    "token_length": 55,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9998132586479187,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9998132586479187,
+      1.1123653166578151e-05,
+      4.683233055402525e-05,
+      0.00012880409485660493
+    ],
+    "seed": 44,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9995999932289124,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00029824726516380906,
+      0.9995999932289124,
+      9.311734174843878e-05,
+      8.661261745146476e-06
+    ],
+    "seed": 44,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9989950060844421,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0004074089811183512,
+      0.9989950060844421,
+      0.0005030829343013465,
+      9.45264837355353e-05
+    ],
+    "seed": 44,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9984625577926636,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 116477,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0002691373520065099,
+      0.9984625577926636,
+      0.0011782486690208316,
+      9.014972602017224e-05
+    ],
+    "seed": 44,
+    "text": "An Effort at a Union Comes Up a Loser at the Track A former exercise rider at Santa Anita stables in California had hoped to organize a strike by the stable hands just before the racing season resumed the morning after Christmas.",
+    "token_length": 50,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.997297465801239,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 5777,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0004867761745117605,
+      0.997297465801239,
+      0.0012626012321561575,
+      0.000953061506152153
+    ],
+    "seed": 44,
+    "text": "Activities Slowly Resume in Florida Schools Hit Hard by Storm The Lemon Bay Manta Rays were not going to let a hurricane get in the way of football. On Friday, they headed to the practice field for the first time in eight ",
+    "token_length": 52,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9955794215202332,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 43025,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0035487881395965815,
+      5.8036966947838664e-05,
+      0.0008137922850437462,
+      0.9955794215202332
+    ],
+    "seed": 44,
+    "text": "X-Prize craft set for space shot The race for the \\$10m Ansari X-Prize begins in earnest on Wednesday as SpaceShipOne prepares to rocket to more than 100km above the Earth.",
+    "token_length": 48,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9947655200958252,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 100363,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0019354106625542045,
+      0.0001576318609295413,
+      0.003141481662169099,
+      0.9947655200958252
+    ],
+    "seed": 44,
+    "text": "Hi-tech tools fuel phishing boom Reports suggest phishing gangs are turning to automatic tools to mount more attacks than ever.",
+    "token_length": 27,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9947599768638611,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 7275,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9947599768638611,
+      0.00021545599156524986,
+      0.004903756082057953,
+      0.0001208598623634316
+    ],
+    "seed": 44,
+    "text": "Referendum confirmed, Chvez looks ahead CARACAS - Venezuelan leader Hugo Chvez urged his foes to accept their defeat and move on yesterday, after an audit of last week #39;s recall referendum confirmed the president #39;s victory.",
+    "token_length": 55,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.994721531867981,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 57417,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.005219819489866495,
+      0.994721531867981,
+      3.985381044913083e-05,
+      1.8825609004125e-05
+    ],
+    "seed": 44,
+    "text": "Canas Wins on Opening Day at CA Trophy Sixth-seeded Guillermo Canas of Argentina beat wild card Julian Knowle of Austria 6-2, 6-4 Monday on the first day of the CA Trophy.",
+    "token_length": 47,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9942030310630798,
+    "config": "late_only_low",
+    "correct": false,
+    "example_id": 19509,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0019801873713731766,
+      0.000500669761095196,
+      0.0033161896280944347,
+      0.9942030310630798
+    ],
+    "seed": 44,
+    "text": "Pay phones have become an old-fashioned hang-up There are 1.1 million fossils in the collection of Harvard's Museum of Natural History: invertebrate, vertebrate, and one of more recent origin. Insert 50 cents, and it lets you make a phone call.",
+    "token_length": 58,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9998036026954651,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9998036026954651,
+      1.473630345572019e-05,
+      5.828321445733309e-05,
+      0.00012338555825408548
+    ],
+    "seed": 42,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9997686743736267,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00014766803360544145,
+      0.9997686743736267,
+      7.140759407775477e-05,
+      1.22163983178325e-05
+    ],
+    "seed": 42,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9990949630737305,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00029809659463353455,
+      0.9990949630737305,
+      0.0005031332839280367,
+      0.00010382741311332211
+    ],
+    "seed": 42,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9986914992332458,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 5777,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0002266883384436369,
+      0.9986914992332458,
+      0.0006019285065121949,
+      0.0004798992595169693
+    ],
+    "seed": 42,
+    "text": "Activities Slowly Resume in Florida Schools Hit Hard by Storm The Lemon Bay Manta Rays were not going to let a hurricane get in the way of football. On Friday, they headed to the practice field for the first time in eight ",
+    "token_length": 52,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9979075193405151,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 116477,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00019374460680410266,
+      0.9979075193405151,
+      0.0017167383339256048,
+      0.00018200620252173394
+    ],
+    "seed": 42,
+    "text": "An Effort at a Union Comes Up a Loser at the Track A former exercise rider at Santa Anita stables in California had hoped to organize a strike by the stable hands just before the racing season resumed the morning after Christmas.",
+    "token_length": 50,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9975454211235046,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 43025,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0015534121775999665,
+      3.9966951590031385e-05,
+      0.0008612333331257105,
+      0.9975454211235046
+    ],
+    "seed": 42,
+    "text": "X-Prize craft set for space shot The race for the \\$10m Ansari X-Prize begins in earnest on Wednesday as SpaceShipOne prepares to rocket to more than 100km above the Earth.",
+    "token_length": 48,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9966644644737244,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 57417,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.003272859612479806,
+      0.9966644644737244,
+      4.317641651141457e-05,
+      1.9461136616882868e-05
+    ],
+    "seed": 42,
+    "text": "Canas Wins on Opening Day at CA Trophy Sixth-seeded Guillermo Canas of Argentina beat wild card Julian Knowle of Austria 6-2, 6-4 Monday on the first day of the CA Trophy.",
+    "token_length": 47,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9959229230880737,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 19509,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0018780470127239823,
+      0.0006541261100210249,
+      0.0015448392368853092,
+      0.9959229230880737
+    ],
+    "seed": 42,
+    "text": "Pay phones have become an old-fashioned hang-up There are 1.1 million fossils in the collection of Harvard's Museum of Natural History: invertebrate, vertebrate, and one of more recent origin. Insert 50 cents, and it lets you make a phone call.",
+    "token_length": 58,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9958221912384033,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 105483,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9958221912384033,
+      2.006193062698003e-05,
+      0.002643035724759102,
+      0.001514806179329753
+    ],
+    "seed": 42,
+    "text": "Oligarchs still control Russia: Putin (AFP) AFP - Russian President Vladimir Putin conceded that oligarchs who made their billions in the first hectic days of post-Soviet reform still held a grip over the state despite his efforts to sideline them from power.",
+    "token_length": 57,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9952595829963684,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 17555,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.00030399428214877844,
+      2.1343748812796548e-05,
+      0.9952595829963684,
+      0.00441511906683445
+    ],
+    "seed": 42,
+    "text": "Starbucks beverage prices to rise by end of the year Starbucks, the largest US chain of coffee shops, plans to raise its beverage prices by year #39;s end to cover higher costs for milk and health insurance amid slowing sales.",
+    "token_length": 49,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9997885823249817,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0001253267255378887,
+      0.9997885823249817,
+      7.842745253583416e-05,
+      7.644978722964879e-06
+    ],
+    "seed": 43,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9997109770774841,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9997109770774841,
+      1.921798502735328e-05,
+      9.312768816016614e-05,
+      0.00017672528338152915
+    ],
+    "seed": 43,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9987154006958008,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0003978599270340055,
+      0.9987154006958008,
+      0.0007260817219503224,
+      0.00016074995801318437
+    ],
+    "seed": 43,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9980675578117371,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 116477,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00014400185318663716,
+      0.9980675578117371,
+      0.0016970100114122033,
+      9.153315477306023e-05
+    ],
+    "seed": 43,
+    "text": "An Effort at a Union Comes Up a Loser at the Track A former exercise rider at Santa Anita stables in California had hoped to organize a strike by the stable hands just before the racing season resumed the morning after Christmas.",
+    "token_length": 50,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9976919889450073,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 5777,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0002410669985692948,
+      0.9976919889450073,
+      0.001150066265836358,
+      0.0009169128024950624
+    ],
+    "seed": 43,
+    "text": "Activities Slowly Resume in Florida Schools Hit Hard by Storm The Lemon Bay Manta Rays were not going to let a hurricane get in the way of football. On Friday, they headed to the practice field for the first time in eight ",
+    "token_length": 52,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9963029623031616,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 43025,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0026288628578186035,
+      3.868905332637951e-05,
+      0.0010294774547219276,
+      0.9963029623031616
+    ],
+    "seed": 43,
+    "text": "X-Prize craft set for space shot The race for the \\$10m Ansari X-Prize begins in earnest on Wednesday as SpaceShipOne prepares to rocket to more than 100km above the Earth.",
+    "token_length": 48,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9960926175117493,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 19509,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0013424084754660726,
+      0.00040306407026946545,
+      0.0021619871258735657,
+      0.9960926175117493
+    ],
+    "seed": 43,
+    "text": "Pay phones have become an old-fashioned hang-up There are 1.1 million fossils in the collection of Harvard's Museum of Natural History: invertebrate, vertebrate, and one of more recent origin. Insert 50 cents, and it lets you make a phone call.",
+    "token_length": 58,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9959646463394165,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 57417,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00397599209100008,
+      0.9959646463394165,
+      3.9903618016978726e-05,
+      1.944747236848343e-05
+    ],
+    "seed": 43,
+    "text": "Canas Wins on Opening Day at CA Trophy Sixth-seeded Guillermo Canas of Argentina beat wild card Julian Knowle of Austria 6-2, 6-4 Monday on the first day of the CA Trophy.",
+    "token_length": 47,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9953774213790894,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 17555,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.00041556009091436863,
+      1.825843719416298e-05,
+      0.9953774213790894,
+      0.004188819322735071
+    ],
+    "seed": 43,
+    "text": "Starbucks beverage prices to rise by end of the year Starbucks, the largest US chain of coffee shops, plans to raise its beverage prices by year #39;s end to cover higher costs for milk and health insurance amid slowing sales.",
+    "token_length": 49,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9947609305381775,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 79380,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0051390971057116985,
+      1.9423967387410812e-05,
+      0.9947609305381775,
+      8.051010081544518e-05
+    ],
+    "seed": 43,
+    "text": "All Eyes On Nigeria As Oil Price Bounces Oil prices bounced higher on Friday after two days of sharp declines that came on the heels of rising inventories of crude in the US and a move by China to cool its economy.",
+    "token_length": 47,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.999745786190033,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.999745786190033,
+      2.391800080658868e-05,
+      6.107675289968029e-05,
+      0.00016929834964685142
+    ],
+    "seed": 44,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9996738433837891,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00019869019160978496,
+      0.9996738433837891,
+      0.00012051170051563531,
+      6.960033715586178e-06
+    ],
+    "seed": 44,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9990041851997375,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0004726070328615606,
+      0.9990041851997375,
+      0.0004370900278445333,
+      8.606813207734376e-05
+    ],
+    "seed": 44,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9985824823379517,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 116477,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00018791072943713516,
+      0.9985824823379517,
+      0.0011646614875644445,
+      6.494021363323554e-05
+    ],
+    "seed": 44,
+    "text": "An Effort at a Union Comes Up a Loser at the Track A former exercise rider at Santa Anita stables in California had hoped to organize a strike by the stable hands just before the racing season resumed the morning after Christmas.",
+    "token_length": 50,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9974095225334167,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 5777,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0004164084675721824,
+      0.9974095225334167,
+      0.0013130450388416648,
+      0.0008611159864813089
+    ],
+    "seed": 44,
+    "text": "Activities Slowly Resume in Florida Schools Hit Hard by Storm The Lemon Bay Manta Rays were not going to let a hurricane get in the way of football. On Friday, they headed to the practice field for the first time in eight ",
+    "token_length": 52,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9967283010482788,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 57417,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0032097625080496073,
+      0.9967283010482788,
+      4.5251395931700245e-05,
+      1.664705814619083e-05
+    ],
+    "seed": 44,
+    "text": "Canas Wins on Opening Day at CA Trophy Sixth-seeded Guillermo Canas of Argentina beat wild card Julian Knowle of Austria 6-2, 6-4 Monday on the first day of the CA Trophy.",
+    "token_length": 47,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9966716766357422,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 19509,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0015399734256789088,
+      0.0004864707589149475,
+      0.0013018632307648659,
+      0.9966716766357422
+    ],
+    "seed": 44,
+    "text": "Pay phones have become an old-fashioned hang-up There are 1.1 million fossils in the collection of Harvard's Museum of Natural History: invertebrate, vertebrate, and one of more recent origin. Insert 50 cents, and it lets you make a phone call.",
+    "token_length": 58,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9959568381309509,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 43025,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.003197896061465144,
+      3.748568633454852e-05,
+      0.0008077654638327658,
+      0.9959568381309509
+    ],
+    "seed": 44,
+    "text": "X-Prize craft set for space shot The race for the \\$10m Ansari X-Prize begins in earnest on Wednesday as SpaceShipOne prepares to rocket to more than 100km above the Earth.",
+    "token_length": 48,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9954838752746582,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 7275,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9954838752746582,
+      0.0001932740560732782,
+      0.004205663222819567,
+      0.00011722664203261957
+    ],
+    "seed": 44,
+    "text": "Referendum confirmed, Chvez looks ahead CARACAS - Venezuelan leader Hugo Chvez urged his foes to accept their defeat and move on yesterday, after an audit of last week #39;s recall referendum confirmed the president #39;s victory.",
+    "token_length": 55,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9948439598083496,
+    "config": "late_only_medium",
+    "correct": false,
+    "example_id": 59166,
+    "length_bin": "(64.0, 128.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.00013069171109236777,
+      4.911558335152222e-06,
+      0.005020469427108765,
+      0.9948439598083496
+    ],
+    "seed": 44,
+    "text": "Microsoft #39;s Announces Plans for Your Digital Living Room and 22 &lt;b&gt;...&lt;/b&gt; Microsoft began the latest phase of its big push for consumers #39; digital lives by unveiling Windows XP Media Centre Edition 2005 (MCE) and a host of products designed to work alongside it.",
+    "token_length": 72,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9998206496238708,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9998206496238708,
+      7.887909305281937e-06,
+      0.00010804184421431273,
+      6.351453339448199e-05
+    ],
+    "seed": 42,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9993141889572144,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0004406548978295177,
+      0.9993141889572144,
+      0.0002114285307470709,
+      3.3715223253238946e-05
+    ],
+    "seed": 42,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9977466464042664,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 84298,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9977466464042664,
+      9.294469782616943e-05,
+      0.0018741508247330785,
+      0.00028628981090150774
+    ],
+    "seed": 42,
+    "text": "Netherlands brings me luck: Manmohan Singh: World News: The Hague, Nov 8 : Indian Prime Minister Manmohan Singh says a visit to the Netherlands brought him luck. It was on his return from a visit to this country in 1991 that he was called upon to ",
+    "token_length": 61,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9976750016212463,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0016092046862468123,
+      0.9976750016212463,
+      0.0005475042853504419,
+      0.00016828901425469667
+    ],
+    "seed": 42,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9971000552177429,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 57417,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.002844752511009574,
+      0.9971000552177429,
+      3.160235064569861e-05,
+      2.3484872144763358e-05
+    ],
+    "seed": 42,
+    "text": "Canas Wins on Opening Day at CA Trophy Sixth-seeded Guillermo Canas of Argentina beat wild card Julian Knowle of Austria 6-2, 6-4 Monday on the first day of the CA Trophy.",
+    "token_length": 47,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9970232844352722,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 19509,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0016592016909271479,
+      0.000334464042680338,
+      0.0009830446215346456,
+      0.9970232844352722
+    ],
+    "seed": 42,
+    "text": "Pay phones have become an old-fashioned hang-up There are 1.1 million fossils in the collection of Harvard's Museum of Natural History: invertebrate, vertebrate, and one of more recent origin. Insert 50 cents, and it lets you make a phone call.",
+    "token_length": 58,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9968183040618896,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 17555,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0004789991653524339,
+      4.6692046453244984e-05,
+      0.9968183040618896,
+      0.0026560344267636538
+    ],
+    "seed": 42,
+    "text": "Starbucks beverage prices to rise by end of the year Starbucks, the largest US chain of coffee shops, plans to raise its beverage prices by year #39;s end to cover higher costs for milk and health insurance amid slowing sales.",
+    "token_length": 49,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.996595561504364,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 43025,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0025687196757644415,
+      2.744270568655338e-05,
+      0.0008082835120148957,
+      0.996595561504364
+    ],
+    "seed": 42,
+    "text": "X-Prize craft set for space shot The race for the \\$10m Ansari X-Prize begins in earnest on Wednesday as SpaceShipOne prepares to rocket to more than 100km above the Earth.",
+    "token_length": 48,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9961677193641663,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 7476,
+    "length_bin": "(64.0, 128.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.003239438636228442,
+      0.00012883673480246216,
+      0.9961677193641663,
+      0.0004639588878490031
+    ],
+    "seed": 42,
+    "text": "Volkswagen Says  #39;No Room #39; for Wage Hikes FRANKFURT, Germany Aug. 23, 2004 - Automaker Volkswagen said Monday there is  quot;no room quot; for wage increases this year as it prepares for pay talks with Germany #39;s largest industrial union.",
+    "token_length": 68,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9957165122032166,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 60448,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9957165122032166,
+      0.000907975947484374,
+      0.0007888631662353873,
+      0.00258658267557621
+    ],
+    "seed": 42,
+    "text": "Englishman arrested for assaulting child Austin police are working with overseas officials to bring charges against an English man for sexual assault of a child, a second-degree felony.",
+    "token_length": 36,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9998989105224609,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9998989105224609,
+      4.3564587031141855e-06,
+      6.45197942503728e-05,
+      3.219012069166638e-05
+    ],
+    "seed": 43,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9991992115974426,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0004440599004738033,
+      0.9991992115974426,
+      0.0002958076656796038,
+      6.104335625423118e-05
+    ],
+    "seed": 43,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9989602565765381,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0008326609386131167,
+      0.9989602565765381,
+      0.0001738547725835815,
+      3.318076051073149e-05
+    ],
+    "seed": 43,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9975795149803162,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 34392,
+    "length_bin": "(64.0, 128.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0004132383910473436,
+      2.8952954380656593e-06,
+      0.0020044525153934956,
+      0.9975795149803162
+    ],
+    "seed": 43,
+    "text": "Sony's Smaller PS2 to Debut in U.S., Europe on Nov 1 (Reuters) Reuters - Japan's Sony Corp. said on Tuesday it\\would launch a new version of its popular PlayStation 2 game\\console in the United States and Europe on Nov. 1 at a price of\\ #36;149 and 149 euros ( #36;181) respectively.",
+    "token_length": 79,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9972136616706848,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 93756,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0006705060950480402,
+      0.0018297581700608134,
+      0.9972136616706848,
+      0.0002861368702724576
+    ],
+    "seed": 43,
+    "text": "GLAZER HOUNDED WHERE EVER HE GOES Yesterday Deutsche bank were reported to be involved in talks on Monday with the Glazer camp about the possibility of replacing JP Morgan - not any more they ain #39;t.",
+    "token_length": 51,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9969833493232727,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 19509,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0017118018586188555,
+      0.00029057575738988817,
+      0.0010142091196030378,
+      0.9969833493232727
+    ],
+    "seed": 43,
+    "text": "Pay phones have become an old-fashioned hang-up There are 1.1 million fossils in the collection of Harvard's Museum of Natural History: invertebrate, vertebrate, and one of more recent origin. Insert 50 cents, and it lets you make a phone call.",
+    "token_length": 58,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.996732234954834,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 57417,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.003203512169420719,
+      0.996732234954834,
+      3.110092075075954e-05,
+      3.310675674583763e-05
+    ],
+    "seed": 43,
+    "text": "Canas Wins on Opening Day at CA Trophy Sixth-seeded Guillermo Canas of Argentina beat wild card Julian Knowle of Austria 6-2, 6-4 Monday on the first day of the CA Trophy.",
+    "token_length": 47,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9959772229194641,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 17555,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0007647926104255021,
+      1.6122723536682315e-05,
+      0.9959772229194641,
+      0.0032419832423329353
+    ],
+    "seed": 43,
+    "text": "Starbucks beverage prices to rise by end of the year Starbucks, the largest US chain of coffee shops, plans to raise its beverage prices by year #39;s end to cover higher costs for milk and health insurance amid slowing sales.",
+    "token_length": 49,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9959444403648376,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 43025,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0037569724954664707,
+      1.7161984942504205e-05,
+      0.0002813422179315239,
+      0.9959444403648376
+    ],
+    "seed": 43,
+    "text": "X-Prize craft set for space shot The race for the \\$10m Ansari X-Prize begins in earnest on Wednesday as SpaceShipOne prepares to rocket to more than 100km above the Earth.",
+    "token_length": 48,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9957308173179626,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 116477,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0012028900673612952,
+      0.9957308173179626,
+      0.002264919923618436,
+      0.0008012974867597222
+    ],
+    "seed": 43,
+    "text": "An Effort at a Union Comes Up a Loser at the Track A former exercise rider at Santa Anita stables in California had hoped to organize a strike by the stable hands just before the racing season resumed the morning after Christmas.",
+    "token_length": 50,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9996867179870605,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9996867179870605,
+      1.3003222193219699e-05,
+      0.00022252534108702093,
+      7.780919986544177e-05
+    ],
+    "seed": 44,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9988986253738403,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0005700126639567316,
+      0.9988986253738403,
+      0.0004913816228508949,
+      4.002116838819347e-05
+    ],
+    "seed": 44,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9982921481132507,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0015156003646552563,
+      0.9982921481132507,
+      0.00015094660921022296,
+      4.126650674152188e-05
+    ],
+    "seed": 44,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9981821775436401,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 84298,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9981821775436401,
+      0.0001021243297145702,
+      0.0009727210272103548,
+      0.0007429035031236708
+    ],
+    "seed": 44,
+    "text": "Netherlands brings me luck: Manmohan Singh: World News: The Hague, Nov 8 : Indian Prime Minister Manmohan Singh says a visit to the Netherlands brought him luck. It was on his return from a visit to this country in 1991 that he was called upon to ",
+    "token_length": 61,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9973275661468506,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 34392,
+    "length_bin": "(64.0, 128.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.00035337224835529923,
+      5.756528025813168e-06,
+      0.002313295379281044,
+      0.9973275661468506
+    ],
+    "seed": 44,
+    "text": "Sony's Smaller PS2 to Debut in U.S., Europe on Nov 1 (Reuters) Reuters - Japan's Sony Corp. said on Tuesday it\\would launch a new version of its popular PlayStation 2 game\\console in the United States and Europe on Nov. 1 at a price of\\ #36;149 and 149 euros ( #36;181) respectively.",
+    "token_length": 79,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9962265491485596,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 43025,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.003013774985447526,
+      8.449817687505856e-05,
+      0.0006750960019417107,
+      0.9962265491485596
+    ],
+    "seed": 44,
+    "text": "X-Prize craft set for space shot The race for the \\$10m Ansari X-Prize begins in earnest on Wednesday as SpaceShipOne prepares to rocket to more than 100km above the Earth.",
+    "token_length": 48,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9956254959106445,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 93756,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0007645225268788636,
+      0.0030593881383538246,
+      0.9956254959106445,
+      0.0005506649031303823
+    ],
+    "seed": 44,
+    "text": "GLAZER HOUNDED WHERE EVER HE GOES Yesterday Deutsche bank were reported to be involved in talks on Monday with the Glazer camp about the possibility of replacing JP Morgan - not any more they ain #39;t.",
+    "token_length": 51,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9954912066459656,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 19509,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.003215184435248375,
+      0.0002405352279311046,
+      0.0010530322324484587,
+      0.9954912066459656
+    ],
+    "seed": 44,
+    "text": "Pay phones have become an old-fashioned hang-up There are 1.1 million fossils in the collection of Harvard's Museum of Natural History: invertebrate, vertebrate, and one of more recent origin. Insert 50 cents, and it lets you make a phone call.",
+    "token_length": 58,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9954089522361755,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 105483,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9954089522361755,
+      4.519149661064148e-05,
+      0.002908694790676236,
+      0.0016372164245694876
+    ],
+    "seed": 44,
+    "text": "Oligarchs still control Russia: Putin (AFP) AFP - Russian President Vladimir Putin conceded that oligarchs who made their billions in the first hectic days of post-Soviet reform still held a grip over the state despite his efforts to sideline them from power.",
+    "token_length": 57,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9952940344810486,
+    "config": "uniform_high",
+    "correct": false,
+    "example_id": 17555,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0006850854260846972,
+      3.204187305527739e-05,
+      0.9952940344810486,
+      0.00398886576294899
+    ],
+    "seed": 44,
+    "text": "Starbucks beverage prices to rise by end of the year Starbucks, the largest US chain of coffee shops, plans to raise its beverage prices by year #39;s end to cover higher costs for milk and health insurance amid slowing sales.",
+    "token_length": 49,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9997062087059021,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9997062087059021,
+      1.147552757174708e-05,
+      0.0001767244393704459,
+      0.00010552698950050399
+    ],
+    "seed": 42,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9995291233062744,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0003405849274713546,
+      0.9995291233062744,
+      9.606639650883153e-05,
+      3.425352770136669e-05
+    ],
+    "seed": 42,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9977188110351562,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 116477,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0005874121561646461,
+      0.9977188110351562,
+      0.001500009442679584,
+      0.00019370796508155763
+    ],
+    "seed": 42,
+    "text": "An Effort at a Union Comes Up a Loser at the Track A former exercise rider at Santa Anita stables in California had hoped to organize a strike by the stable hands just before the racing season resumed the morning after Christmas.",
+    "token_length": 50,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9970867037773132,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 19509,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0017663233447819948,
+      0.0003191681462340057,
+      0.0008278590976260602,
+      0.9970867037773132
+    ],
+    "seed": 42,
+    "text": "Pay phones have become an old-fashioned hang-up There are 1.1 million fossils in the collection of Harvard's Museum of Natural History: invertebrate, vertebrate, and one of more recent origin. Insert 50 cents, and it lets you make a phone call.",
+    "token_length": 58,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9967275857925415,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0026480231899768114,
+      0.9967275857925415,
+      0.0004827120283152908,
+      0.00014157898840494454
+    ],
+    "seed": 42,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9955857992172241,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 17555,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0007294833776541054,
+      2.419356314931065e-05,
+      0.9955857992172241,
+      0.003660568268969655
+    ],
+    "seed": 42,
+    "text": "Starbucks beverage prices to rise by end of the year Starbucks, the largest US chain of coffee shops, plans to raise its beverage prices by year #39;s end to cover higher costs for milk and health insurance amid slowing sales.",
+    "token_length": 49,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9951135516166687,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 84298,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9951135516166687,
+      0.0003444200847297907,
+      0.0026360012125223875,
+      0.0019060715567320585
+    ],
+    "seed": 42,
+    "text": "Netherlands brings me luck: Manmohan Singh: World News: The Hague, Nov 8 : Indian Prime Minister Manmohan Singh says a visit to the Netherlands brought him luck. It was on his return from a visit to this country in 1991 that he was called upon to ",
+    "token_length": 61,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.994971513748169,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 43025,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.004370947368443012,
+      8.983453153632581e-05,
+      0.0005677716690115631,
+      0.994971513748169
+    ],
+    "seed": 42,
+    "text": "X-Prize craft set for space shot The race for the \\$10m Ansari X-Prize begins in earnest on Wednesday as SpaceShipOne prepares to rocket to more than 100km above the Earth.",
+    "token_length": 48,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9947414398193359,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 60448,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9947414398193359,
+      0.0008655482670292258,
+      0.0010359255829825997,
+      0.003357097040861845
+    ],
+    "seed": 42,
+    "text": "Englishman arrested for assaulting child Austin police are working with overseas officials to bring charges against an English man for sexual assault of a child, a second-degree felony.",
+    "token_length": 36,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9943009614944458,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 93756,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0033951655495911837,
+      0.0016807286301627755,
+      0.9943009614944458,
+      0.0006231549195945263
+    ],
+    "seed": 42,
+    "text": "GLAZER HOUNDED WHERE EVER HE GOES Yesterday Deutsche bank were reported to be involved in talks on Monday with the Glazer camp about the possibility of replacing JP Morgan - not any more they ain #39;t.",
+    "token_length": 51,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9997738003730774,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9997738003730774,
+      6.337817012536107e-06,
+      0.00012146902736276388,
+      9.836861863732338e-05
+    ],
+    "seed": 43,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.999250590801239,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0004992956528440118,
+      0.999250590801239,
+      0.00018803645798470825,
+      6.200784264365211e-05
+    ],
+    "seed": 43,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9986634254455566,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0011027686996385455,
+      0.9986634254455566,
+      0.00017654009570833296,
+      5.7314184232382104e-05
+    ],
+    "seed": 43,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9976391792297363,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 19509,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.001323648146353662,
+      0.0001485092070652172,
+      0.0008886553114280105,
+      0.9976391792297363
+    ],
+    "seed": 43,
+    "text": "Pay phones have become an old-fashioned hang-up There are 1.1 million fossils in the collection of Harvard's Museum of Natural History: invertebrate, vertebrate, and one of more recent origin. Insert 50 cents, and it lets you make a phone call.",
+    "token_length": 58,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9968333840370178,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 116477,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0008539211703464389,
+      0.9968333840370178,
+      0.0019093657610937953,
+      0.00040336381061933935
+    ],
+    "seed": 43,
+    "text": "An Effort at a Union Comes Up a Loser at the Track A former exercise rider at Santa Anita stables in California had hoped to organize a strike by the stable hands just before the racing season resumed the morning after Christmas.",
+    "token_length": 50,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9957231283187866,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 84298,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9957231283187866,
+      0.0003726350551005453,
+      0.0011935197981074452,
+      0.0027107333298772573
+    ],
+    "seed": 43,
+    "text": "Netherlands brings me luck: Manmohan Singh: World News: The Hague, Nov 8 : Indian Prime Minister Manmohan Singh says a visit to the Netherlands brought him luck. It was on his return from a visit to this country in 1991 that he was called upon to ",
+    "token_length": 61,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9956328272819519,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 34392,
+    "length_bin": "(64.0, 128.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0003445998299866915,
+      8.900735338102095e-06,
+      0.004013672471046448,
+      0.9956328272819519
+    ],
+    "seed": 43,
+    "text": "Sony's Smaller PS2 to Debut in U.S., Europe on Nov 1 (Reuters) Reuters - Japan's Sony Corp. said on Tuesday it\\would launch a new version of its popular PlayStation 2 game\\console in the United States and Europe on Nov. 1 at a price of\\ #36;149 and 149 euros ( #36;181) respectively.",
+    "token_length": 79,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9954904913902283,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 93756,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.002506433054804802,
+      0.0012505057966336608,
+      0.9954904913902283,
+      0.000752567604649812
+    ],
+    "seed": 43,
+    "text": "GLAZER HOUNDED WHERE EVER HE GOES Yesterday Deutsche bank were reported to be involved in talks on Monday with the Glazer camp about the possibility of replacing JP Morgan - not any more they ain #39;t.",
+    "token_length": 51,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9944633841514587,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 17555,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0012202775105834007,
+      2.270212644361891e-05,
+      0.9944633841514587,
+      0.004293640144169331
+    ],
+    "seed": 43,
+    "text": "Starbucks beverage prices to rise by end of the year Starbucks, the largest US chain of coffee shops, plans to raise its beverage prices by year #39;s end to cover higher costs for milk and health insurance amid slowing sales.",
+    "token_length": 49,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9942862391471863,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 60448,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9942862391471863,
+      0.0008255339344032109,
+      0.0009957840666174889,
+      0.003892518812790513
+    ],
+    "seed": 43,
+    "text": "Englishman arrested for assaulting child Austin police are working with overseas officials to bring charges against an English man for sexual assault of a child, a second-degree felony.",
+    "token_length": 36,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9998200535774231,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9998200535774231,
+      7.4100012170674745e-06,
+      0.00010229190229438245,
+      7.030413689790294e-05
+    ],
+    "seed": 44,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9992852807044983,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0005192033131606877,
+      0.9992852807044983,
+      0.00016337457054760307,
+      3.2170362828765064e-05
+    ],
+    "seed": 44,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9983870983123779,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0013787539210170507,
+      0.9983870983123779,
+      0.0001999907981371507,
+      3.421439032536e-05
+    ],
+    "seed": 44,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9980941414833069,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 19509,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.001321667805314064,
+      0.00011938491661567241,
+      0.00046485610073432326,
+      0.9980941414833069
+    ],
+    "seed": 44,
+    "text": "Pay phones have become an old-fashioned hang-up There are 1.1 million fossils in the collection of Harvard's Museum of Natural History: invertebrate, vertebrate, and one of more recent origin. Insert 50 cents, and it lets you make a phone call.",
+    "token_length": 58,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9971983432769775,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 116477,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0009909284999594092,
+      0.9971983432769775,
+      0.0016856263391673565,
+      0.00012500202865339816
+    ],
+    "seed": 44,
+    "text": "An Effort at a Union Comes Up a Loser at the Track A former exercise rider at Santa Anita stables in California had hoped to organize a strike by the stable hands just before the racing season resumed the morning after Christmas.",
+    "token_length": 50,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9959062337875366,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 60448,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9959062337875366,
+      0.0006963019841350615,
+      0.0008204442565329373,
+      0.0025769895873963833
+    ],
+    "seed": 44,
+    "text": "Englishman arrested for assaulting child Austin police are working with overseas officials to bring charges against an English man for sexual assault of a child, a second-degree felony.",
+    "token_length": 36,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9954701662063599,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 17555,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0009006871259771287,
+      1.0734581337601412e-05,
+      0.9954701662063599,
+      0.0036183842457830906
+    ],
+    "seed": 44,
+    "text": "Starbucks beverage prices to rise by end of the year Starbucks, the largest US chain of coffee shops, plans to raise its beverage prices by year #39;s end to cover higher costs for milk and health insurance amid slowing sales.",
+    "token_length": 49,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9954016208648682,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 34392,
+    "length_bin": "(64.0, 128.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0005999456625431776,
+      9.181141649605706e-06,
+      0.003989296965301037,
+      0.9954016208648682
+    ],
+    "seed": 44,
+    "text": "Sony's Smaller PS2 to Debut in U.S., Europe on Nov 1 (Reuters) Reuters - Japan's Sony Corp. said on Tuesday it\\would launch a new version of its popular PlayStation 2 game\\console in the United States and Europe on Nov. 1 at a price of\\ #36;149 and 149 euros ( #36;181) respectively.",
+    "token_length": 79,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9951684474945068,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 47709,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0005998050910420716,
+      0.9951684474945068,
+      0.004106937907636166,
+      0.00012474757386371493
+    ],
+    "seed": 44,
+    "text": "Conway or the highway What a shame that Larry Ellison and Craig Conway never got the chance to reunite for that highly anticipated exit interview. It would have been a blockbuster on pay-per-view.",
+    "token_length": 46,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9948340654373169,
+    "config": "uniform_low",
+    "correct": false,
+    "example_id": 100363,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0014956725062802434,
+      1.5128512131923344e-05,
+      0.003655126318335533,
+      0.9948340654373169
+    ],
+    "seed": 44,
+    "text": "Hi-tech tools fuel phishing boom Reports suggest phishing gangs are turning to automatic tools to mount more attacks than ever.",
+    "token_length": 27,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9998481273651123,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9998481273651123,
+      7.4102094913541805e-06,
+      9.60970573942177e-05,
+      4.832063859794289e-05
+    ],
+    "seed": 42,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9990635514259338,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0006823284202255309,
+      0.9990635514259338,
+      0.000193969055544585,
+      6.008881246089004e-05
+    ],
+    "seed": 42,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9982991814613342,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 84298,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9982991814613342,
+      8.467397128697485e-05,
+      0.0010726320324465632,
+      0.0005435834173113108
+    ],
+    "seed": 42,
+    "text": "Netherlands brings me luck: Manmohan Singh: World News: The Hague, Nov 8 : Indian Prime Minister Manmohan Singh says a visit to the Netherlands brought him luck. It was on his return from a visit to this country in 1991 that he was called upon to ",
+    "token_length": 61,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9975747466087341,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0019033363787457347,
+      0.9975747466087341,
+      0.000413236441090703,
+      0.0001086446427507326
+    ],
+    "seed": 42,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9966707825660706,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 17555,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0006246401462703943,
+      4.385662396089174e-05,
+      0.9966707825660706,
+      0.00266083306632936
+    ],
+    "seed": 42,
+    "text": "Starbucks beverage prices to rise by end of the year Starbucks, the largest US chain of coffee shops, plans to raise its beverage prices by year #39;s end to cover higher costs for milk and health insurance amid slowing sales.",
+    "token_length": 49,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9960863590240479,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 43025,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0032455066684633493,
+      3.413554804865271e-05,
+      0.000634104770142585,
+      0.9960863590240479
+    ],
+    "seed": 42,
+    "text": "X-Prize craft set for space shot The race for the \\$10m Ansari X-Prize begins in earnest on Wednesday as SpaceShipOne prepares to rocket to more than 100km above the Earth.",
+    "token_length": 48,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9953539371490479,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 19509,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.002605920424684882,
+      0.0003445032925810665,
+      0.0016957047628238797,
+      0.9953539371490479
+    ],
+    "seed": 42,
+    "text": "Pay phones have become an old-fashioned hang-up There are 1.1 million fossils in the collection of Harvard's Museum of Natural History: invertebrate, vertebrate, and one of more recent origin. Insert 50 cents, and it lets you make a phone call.",
+    "token_length": 58,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9948638081550598,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 7476,
+    "length_bin": "(64.0, 128.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.003896682057529688,
+      0.00018721095693763345,
+      0.9948638081550598,
+      0.0010523685486987233
+    ],
+    "seed": 42,
+    "text": "Volkswagen Says  #39;No Room #39; for Wage Hikes FRANKFURT, Germany Aug. 23, 2004 - Automaker Volkswagen said Monday there is  quot;no room quot; for wage increases this year as it prepares for pay talks with Germany #39;s largest industrial union.",
+    "token_length": 68,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9947012662887573,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 57417,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.005219712853431702,
+      0.9947012662887573,
+      3.462488894001581e-05,
+      4.4459236960392445e-05
+    ],
+    "seed": 42,
+    "text": "Canas Wins on Opening Day at CA Trophy Sixth-seeded Guillermo Canas of Argentina beat wild card Julian Knowle of Austria 6-2, 6-4 Monday on the first day of the CA Trophy.",
+    "token_length": 47,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.993433952331543,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 34392,
+    "length_bin": "(64.0, 128.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0011451579630374908,
+      2.1304596884874627e-05,
+      0.005399594083428383,
+      0.993433952331543
+    ],
+    "seed": 42,
+    "text": "Sony's Smaller PS2 to Debut in U.S., Europe on Nov 1 (Reuters) Reuters - Japan's Sony Corp. said on Tuesday it\\would launch a new version of its popular PlayStation 2 game\\console in the United States and Europe on Nov. 1 at a price of\\ #36;149 and 149 euros ( #36;181) respectively.",
+    "token_length": 79,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9998471736907959,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9998471736907959,
+      4.936259301757673e-06,
+      9.314037743024528e-05,
+      5.4754400480305776e-05
+    ],
+    "seed": 43,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9990181922912598,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0008327092509716749,
+      0.9990181922912598,
+      0.0001158189625130035,
+      3.318268500152044e-05
+    ],
+    "seed": 43,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.998788058757782,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0008164150640368462,
+      0.998788058757782,
+      0.0003147560637444258,
+      8.083603461273015e-05
+    ],
+    "seed": 43,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9971911311149597,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 19509,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0016988347051665187,
+      0.00019360551959834993,
+      0.0009164524963125587,
+      0.9971911311149597
+    ],
+    "seed": 43,
+    "text": "Pay phones have become an old-fashioned hang-up There are 1.1 million fossils in the collection of Harvard's Museum of Natural History: invertebrate, vertebrate, and one of more recent origin. Insert 50 cents, and it lets you make a phone call.",
+    "token_length": 58,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9963020086288452,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 34392,
+    "length_bin": "(64.0, 128.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.000517653301358223,
+      6.121491423982661e-06,
+      0.0031741091515868902,
+      0.9963020086288452
+    ],
+    "seed": 43,
+    "text": "Sony's Smaller PS2 to Debut in U.S., Europe on Nov 1 (Reuters) Reuters - Japan's Sony Corp. said on Tuesday it\\would launch a new version of its popular PlayStation 2 game\\console in the United States and Europe on Nov. 1 at a price of\\ #36;149 and 149 euros ( #36;181) respectively.",
+    "token_length": 79,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9961395859718323,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 17555,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.000644124869722873,
+      1.4682298569823615e-05,
+      0.9961395859718323,
+      0.003201607381924987
+    ],
+    "seed": 43,
+    "text": "Starbucks beverage prices to rise by end of the year Starbucks, the largest US chain of coffee shops, plans to raise its beverage prices by year #39;s end to cover higher costs for milk and health insurance amid slowing sales.",
+    "token_length": 49,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9960099458694458,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 93756,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0016705155139788985,
+      0.0016446165973320603,
+      0.9960099458694458,
+      0.0006749492604285479
+    ],
+    "seed": 43,
+    "text": "GLAZER HOUNDED WHERE EVER HE GOES Yesterday Deutsche bank were reported to be involved in talks on Monday with the Glazer camp about the possibility of replacing JP Morgan - not any more they ain #39;t.",
+    "token_length": 51,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9953633546829224,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 57417,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.004582517314702272,
+      0.9953633546829224,
+      2.202356881753076e-05,
+      3.204410313628614e-05
+    ],
+    "seed": 43,
+    "text": "Canas Wins on Opening Day at CA Trophy Sixth-seeded Guillermo Canas of Argentina beat wild card Julian Knowle of Austria 6-2, 6-4 Monday on the first day of the CA Trophy.",
+    "token_length": 47,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9949920773506165,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 116477,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0012019975110888481,
+      0.9949920773506165,
+      0.003142197150737047,
+      0.0006638061022385955
+    ],
+    "seed": 43,
+    "text": "An Effort at a Union Comes Up a Loser at the Track A former exercise rider at Santa Anita stables in California had hoped to organize a strike by the stable hands just before the racing season resumed the morning after Christmas.",
+    "token_length": 50,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.994645357131958,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 7476,
+    "length_bin": "(64.0, 128.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.003909164573997259,
+      0.00010499277414055541,
+      0.994645357131958,
+      0.0013404579367488623
+    ],
+    "seed": 43,
+    "text": "Volkswagen Says  #39;No Room #39; for Wage Hikes FRANKFURT, Germany Aug. 23, 2004 - Automaker Volkswagen said Monday there is  quot;no room quot; for wage increases this year as it prepares for pay talks with Germany #39;s largest industrial union.",
+    "token_length": 68,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9998738765716553,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 44984,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9998738765716553,
+      4.494634595175739e-06,
+      7.141511014197022e-05,
+      5.024680285714567e-05
+    ],
+    "seed": 44,
+    "text": "Baghdad blasts kills at least 16 Insurgents have detonated two bombs near a convoy of US military vehicles in southern Baghdad, killing at least 16 people, Iraqi police say.",
+    "token_length": 39,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9993709921836853,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 56392,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00040439062286168337,
+      0.9993709921836853,
+      0.00019708425679709762,
+      2.751913052634336e-05
+    ],
+    "seed": 44,
+    "text": "Late Field Goal Keeps Jets Perfect Doug Brien kicked a 38-yard field goal with 58 seconds remaining to lift the Jets to a victory and move them to 4-0 for the second time in franchise history.",
+    "token_length": 46,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9985515475273132,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 84298,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 0,
+    "probabilities": [
+      0.9985515475273132,
+      0.00011758789332816377,
+      0.00046871675294823945,
+      0.0008621019660495222
+    ],
+    "seed": 44,
+    "text": "Netherlands brings me luck: Manmohan Singh: World News: The Hague, Nov 8 : Indian Prime Minister Manmohan Singh says a visit to the Netherlands brought him luck. It was on his return from a visit to this country in 1991 that he was called upon to ",
+    "token_length": 61,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9975903034210205,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 19509,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.001756891142576933,
+      0.00011386038386262953,
+      0.0005389702273532748,
+      0.9975903034210205
+    ],
+    "seed": 44,
+    "text": "Pay phones have become an old-fashioned hang-up There are 1.1 million fossils in the collection of Harvard's Museum of Natural History: invertebrate, vertebrate, and one of more recent origin. Insert 50 cents, and it lets you make a phone call.",
+    "token_length": 58,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9975243210792542,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 89077,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0022067194804549217,
+      0.9975243210792542,
+      0.0002229130477644503,
+      4.600070678861812e-05
+    ],
+    "seed": 44,
+    "text": "Santana Unanimous Pick for AL Cy Young As joyous fans celebrated by honking car horns in Caracas, Johan Santana sounded overwhelmed. He became the first Venezuelan to win a Cy Young Award, and not only that, he was a unanimous choice.",
+    "token_length": 59,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9961536526679993,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 93756,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0014744374202564359,
+      0.0018932151142507792,
+      0.9961536526679993,
+      0.0004786797799170017
+    ],
+    "seed": 44,
+    "text": "GLAZER HOUNDED WHERE EVER HE GOES Yesterday Deutsche bank were reported to be involved in talks on Monday with the Glazer camp about the possibility of replacing JP Morgan - not any more they ain #39;t.",
+    "token_length": 51,
+    "true_label": 1
+  },
+  {
+    "confidence": 0.9957895874977112,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 47709,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.00034465405042283237,
+      0.9957895874977112,
+      0.0037307972088456154,
+      0.0001349684753222391
+    ],
+    "seed": 44,
+    "text": "Conway or the highway What a shame that Larry Ellison and Craig Conway never got the chance to reunite for that highly anticipated exit interview. It would have been a blockbuster on pay-per-view.",
+    "token_length": 46,
+    "true_label": 2
+  },
+  {
+    "confidence": 0.9957184195518494,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 116477,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 1,
+    "probabilities": [
+      0.0014623241731896996,
+      0.9957184195518494,
+      0.0025967112742364407,
+      0.00022250949405133724
+    ],
+    "seed": 44,
+    "text": "An Effort at a Union Comes Up a Loser at the Track A former exercise rider at Santa Anita stables in California had hoped to organize a strike by the stable hands just before the racing season resumed the morning after Christmas.",
+    "token_length": 50,
+    "true_label": 0
+  },
+  {
+    "confidence": 0.9955678582191467,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 17555,
+    "length_bin": "(-0.001, 64.0]",
+    "predicted_label": 2,
+    "probabilities": [
+      0.0010449178516864777,
+      1.422240529791452e-05,
+      0.9955678582191467,
+      0.0033730361610651016
+    ],
+    "seed": 44,
+    "text": "Starbucks beverage prices to rise by end of the year Starbucks, the largest US chain of coffee shops, plans to raise its beverage prices by year #39;s end to cover higher costs for milk and health insurance amid slowing sales.",
+    "token_length": 49,
+    "true_label": 3
+  },
+  {
+    "confidence": 0.9952569603919983,
+    "config": "uniform_medium",
+    "correct": false,
+    "example_id": 34392,
+    "length_bin": "(64.0, 128.0]",
+    "predicted_label": 3,
+    "probabilities": [
+      0.0005859627854079008,
+      9.471205885347445e-06,
+      0.004147609695792198,
+      0.9952569603919983
+    ],
+    "seed": 44,
+    "text": "Sony's Smaller PS2 to Debut in U.S., Europe on Nov 1 (Reuters) Reuters - Japan's Sony Corp. said on Tuesday it\\would launch a new version of its popular PlayStation 2 game\\console in the United States and Europe on Nov. 1 at a price of\\ #36;149 and 149 euros ( #36;181) respectively.",
+    "token_length": 79,
+    "true_label": 0
+  }
+]
