@@ -131,6 +131,73 @@ python -m project.analyze
 
 Each configuration runs in a separate process, sequentially. For a smaller initial run, use `--seeds 42`; rerunning the full command skips completed runs and resumes incomplete ones. The completed validation summary should contain **10 rows with `accuracy_count = 3`**.
 
+### Step 4 alternative — Train all three seeds with Slurm
+
+After Step 3, use this option **instead of running Step 4 interactively**. One batch job trains all 30 runs in sequence and generates the validation summary. You can log out after submission. Test evaluation remains a separate step.
+
+From the repository root, keep the environment variables from Step 1 exported. Replace both placeholders with your Slurm account and a partition that provides **A100 40 GB** GPUs. In an active NYU Open OnDemand GPU session, run `echo "$SLURM_JOB_ACCOUNT $SLURM_JOB_PARTITION"` to see the account and partition for that session.
+
+```bash
+account="<your-slurm-account>"
+partition="<your-a100-partition>"
+
+sbatch \
+    --job-name=modernbert-reproduction \
+    --account="$account" \
+    --partition="$partition" \
+    --gres=gpu:1 \
+    --nodes=1 \
+    --ntasks=1 \
+    --cpus-per-task=8 \
+    --mem=48G \
+    --time=12:00:00 \
+    --export=ALL \
+    --chdir="$PWD" \
+    --output="$PROJECT_OUTPUT/slurm-%j.out" \
+    --error="$PROJECT_OUTPUT/slurm-%j.err" \
+    --wrap='
+        export PYTHONUNBUFFERED=1
+        .venv/bin/python -m project.run_suite --seeds 42 43 44 &&
+        .venv/bin/python -m project.analyze
+    '
+```
+
+The example requests one GPU on a dedicated A100 partition. If your partition offers multiple GPU types, use your cluster’s resource syntax to request one A100 40 GB explicitly.
+
+**Check the job status.** Save the ID printed by `sbatch`. For example, if you see `Submitted batch job 123456`, run the following commands with `123456` replaced by your job ID.
+
+```bash
+job_id=123456
+squeue -j "$job_id"
+```
+
+In the `ST` column, `PD` means pending, `CF` means Slurm is preparing the allocated resources, and `R` means running.
+
+**Should you reconnect from a new terminal,** restore the output path you used in Step 1 and the job ID printed by `sbatch`. This example assumes you used your NYU scratch directory and the default output folder. Replace `123456` with your actual job ID.
+
+```bash
+export PROJECT_OUTPUT="$SCRATCH/modernbert-reproduction/experiments-v1"
+job_id=123456
+```
+
+If you used a custom output directory, set `PROJECT_OUTPUT` to its full path instead. If you forgot the ID, run `squeue -u "$USER"` to find active jobs or `ls "$PROJECT_OUTPUT"/slurm-*.out` to see the IDs in the log filenames. You can monitor a submitted job from a login terminal without activating `.venv` or requesting another GPU.
+
+**Check the logs.** Once the job starts, use the command below to see the last 30 lines of each log. The `.out` file shows training progress, and the `.err` file shows warnings and errors.
+
+```bash
+tail -n 30 "$PROJECT_OUTPUT/slurm-$job_id.out" "$PROJECT_OUTPUT/slurm-$job_id.err"
+```
+
+The command returns to the prompt immediately. Run it again for an update.
+
+Once the job leaves the queue, check its final state.
+
+```bash
+sacct -X -j "$job_id" --format=JobID,State,Elapsed,ExitCode
+```
+
+Before Step 5, confirm that the job shows `COMPLETED` with exit code `0:0` and that `$PROJECT_OUTPUT/analysis/validation/summary.csv` lists 10 configurations with `accuracy_count = 3` each. If the job stopped early, check the error log, resolve the cause and resubmit with the same paths to resume.
+
 ### Step 5 — Evaluate the held-out test set
 
 Once all 30 runs are complete and the protocol is fixed:
