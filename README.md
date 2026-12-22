@@ -288,6 +288,4 @@ Model weights, training checkpoints, environments and caches are excluded from G
 - [Correctness checks](docs/VERIFICATION.md) and [tests](tests/test_correctness.py).
 - [References](docs/REFERENCES.md): ModernBERT, LoRA, AdaLoRA and AG News.
 
-Repository for course staff: **https://github.com/arghyas2/modernbert-lora-allocation**. Before submission, confirm that the repository opens while signed out, or grant the course staff access if the repository is private.
-
 **Acknowledgment:** OpenAI Codex assisted with code, documentation and the verification notebook. ChatGPT assisted with result verification, analysis and report drafting. The authors are responsible for the experiments, interpretation and submission.
