@@ -31,7 +31,7 @@ See the [complete test table](results/analysis/test/summary.md) for macro-F1 and
 
 ## 1. Reproduce the main results on CPU
 
-**Use this path to verify the submission. No GPU, model weights, dataset download, or retraining is needed.** Installation requires internet access; notebook execution reads the committed results locally.
+Use this workflow to verify the submitted results without a GPU, pretrained model weights, dataset downloads, or retraining. Internet access is required to clone the repository and install the necessary Python dependencies. Once setup is complete, the notebook can run offline using the experimental results included in the repository.
 
 ### Step 1 — Get the repository
 
