@@ -131,6 +131,8 @@ python -m project.analyze
 
 Each configuration runs in a separate process, sequentially. For a smaller initial run, use `--seeds 42`; rerunning the full command skips completed runs and resumes incomplete ones. The completed validation summary should contain **10 rows with `accuracy_count = 3`**.
 
+**Resume interrupted training.** Restore the same environment/path exports and rerun `python -m project.run_suite --seeds 42 43 44`, followed by `python -m project.analyze`. Checkpoints are saved every 200 optimizer steps and each epoch. Keep the code, settings and recorded software and hardware consistent. The training script reports configuration conflicts before reusing results.
+
 ### Step 4 alternative — Train all three seeds with Slurm
 
 After Step 3, use this option **instead of running Step 4 interactively**. One batch job trains all 30 runs in sequence and generates the validation summary. You can log out after submission. Test evaluation remains a separate step.
@@ -180,7 +182,7 @@ export PROJECT_OUTPUT="$SCRATCH/modernbert-reproduction/experiments-v1"
 job_id=123456
 ```
 
-If you used a custom output directory, set `PROJECT_OUTPUT` to its full path instead. If you forgot the ID, run `squeue -u "$USER"` to find active jobs or `ls "$PROJECT_OUTPUT"/slurm-*.out` to see the IDs in the log filenames. You can monitor a submitted job from a login terminal without activating `.venv` or requesting another GPU.
+If you used a custom output directory, set `PROJECT_OUTPUT` to its full path instead. If you forgot the ID, run `squeue -u "$USER"` to find active jobs or `ls "$PROJECT_OUTPUT"/slurm-*.out | grep -oP '(?<=slurm-)\d+(?=\.out$)'` to see the IDs in the log filenames. You can monitor a submitted job from a login terminal without activating `.venv` or requesting another GPU.
 
 **Check the logs.** Once the job starts, use the command below to see the last 30 lines of each log. The `.out` file shows training progress, and the `.err` file shows warnings and errors.
 
@@ -200,16 +202,45 @@ Before Step 5, confirm that the job shows `COMPLETED` with exit code `0:0` and t
 
 ### Step 5 — Evaluate the held-out test set
 
-Once all 30 runs are complete and the protocol is fixed:
+Use this step after either version of Step 4. If you are still in the same A100 session with the repository's virtual environment activated and all environment variables from Step 1 intact, skip to Verify the completed runs. Otherwise, follow the instructions below to restore the training environment.
+
+**Restore the training environment in a new session.** Open a Bash terminal on an allocated A100 40 GB node. Return to the original repository and restore the four paths from Step 1. The example assumes you cloned the repository under `$SCRATCH`. Adjust the paths if you used different locations during training.
 
 ```bash
-python -m project.evaluate --finalize
+cd "$SCRATCH/modernbert-lora-allocation"
+
+export PROJECT_SCRATCH="$SCRATCH/modernbert-reproduction"
+export PROJECT_DATA="$PROJECT_SCRATCH/data"
+export PROJECT_OUTPUT="$PROJECT_SCRATCH/experiments-v1"
+export HF_HOME="$PROJECT_SCRATCH/huggingface"
+
+source scripts/environment.sh
+source .venv/bin/activate
+python -c 'import sys; print(sys.executable)'
+bash run.sh doctor
+```
+
+Check that Python points to the repository’s `.venv/bin/python`, that `doctor` prints the original data and output directories, and that the A100 40 GB checks pass. You can reuse the existing environment, prepared data and checkpoints without rerunning setup or training. You do not need the Slurm job ID for evaluation.
+
+**Verify the completed runs.** From the repository root, count the completed runs and inspect the validation summary.
+
+```bash
+find "$PROJECT_OUTPUT/research" -name complete.json | wc -l
+cut -d, -f1,6 "$PROJECT_OUTPUT/analysis/validation/summary.csv"
+```
+
+Expect **30 completed runs** and **10 configurations**, each with `accuracy_count = 3`. If either check fails, verify your paths and resolve any missing runs before continuing. The first invocation of `--finalize` locks the list of completed runs in `$PROJECT_OUTPUT/final_protocol.json`.
+
+**Run test evaluation and analysis.** Once all 30 runs are complete and the protocol is fixed, run both commands in the same GPU session.
+
+```bash
+python -m project.evaluate --finalize &&
 python -m project.analyze --split test --bootstrap 10000
 ```
 
-Evaluation is quiet while working. It saves a `test_metrics.json` for each completed evaluation. After all 30 finish, analysis prints the test summary and writes plots and tables.
+Evaluation is quiet while working. It saves a `test_metrics.json` for each completed evaluation. After all 30 finish, analysis prints the test summary and writes plots and tables to `$PROJECT_OUTPUT/analysis/test/`.
 
-**Resume:** restore the same environment/path exports and rerun `python -m project.run_suite --seeds 42 43 44`. Checkpoints are saved every 200 optimizer steps and each epoch. Keep the code, settings and recorded software/hardware consistent; configuration conflicts are reported instead of overwriting results.
+**Resume interrupted evaluation.** Restore the same environment/path exports and rerun the two commands above. Evaluation skips checkpoints with completed test results.
 
 ## Dataset, model and training settings
 
